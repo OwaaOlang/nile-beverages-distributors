@@ -1,0 +1,721 @@
+Order_Date,Order_No,Customer,District,Product,Qty_Crates,Unit_Price_UGX,Payment_Method,Sales_Rep,Revenue_UGX
+2026-10-15,ORD-1000,Mukono Traders,Mbale,Bell Lager 500Ml,20,35000,Cash,Daniel,700000
+2026-09-02,ORD-1001,Kawempe Shop,Gulu,Bell Lager 500Ml,30,35000,Cash,Daniel,1050000
+2026-10-10,ORD-1002,Masaka Stores,Jinja,Fanta Orange 300Ml,15,23000,Cash,Grace,345000
+2026-11-14,ORD-1003,Gulu Corner Shop,Lira,Pepsi 300Ml,15,23000,Mobile Money,Daniel,345000
+2026-11-04,ORD-1004,Njeru Kiosk,Wakiso,Pepsi 300Ml,20,23000,Mobile Money,Brian,460000
+2026-10-04,ORD-1005,Bweyogerere Shop,Entebbe,Bell Lager 500Ml,20,35000,Credit,Brian,700000
+2026-11-28,ORD-1006,Mbale Supermarket,Kampala,Novida 300Ml,10,21000,Cash,Daniel,210000
+2026-09-08,ORD-1007,Masaka Stores,Mbarara,Fanta Orange 300Ml,25,23000,Mobile Money,Brian,575000
+2026-09-23,ORD-1008,Kampala Mini Mart,Mbarara,Nile Special 500Ml,20,36000,Cash,Sarah,720000
+2026-11-05,ORD-1009,Ntinda Mart,Mbale,Stoney 300Ml,10,24000,Cash,Amina,240000
+2026-09-04,ORD-1010,Nakasero Kiosk,Jinja,Mirinda 300Ml,10,22000,Mobile Money,Sarah,220000
+2026-10-06,ORD-1011,Kampala Mini Mart,Lira,Sprite 300Ml,40,23000,Cash,Sarah,920000
+2026-09-13,ORD-1012,Iganga Traders,Gulu,Novida 300Ml,10,21000,Cash,Daniel,210000
+2026-10-24,ORD-1013,Wandegeya Shop,Kampala,Novida 300Ml,15,21000,Cash,Amina,315000
+2026-11-27,ORD-1014,Nakasero Kiosk,Gulu,Coca-Cola 300Ml,60,24000,Mobile Money,Brian,1440000
+2026-11-23,ORD-1015,Soroti Mart,Masaka,Sprite 300Ml,5,23000,Credit,Sarah,115000
+2026-10-16,ORD-1016,Mukono Traders,Gulu,Coca-Cola 300Ml,10,24000,Cash,Daniel,240000
+2026-11-20,ORD-1017,Lira Wholesalers,Kampala,Nile Special 500Ml,10,36000,Cash,Amina,360000
+2026-09-10,ORD-1018,Kampala Mini Mart,Lira,Fanta Orange 300Ml,10,23000,Cash,Grace,230000
+2026-10-27,ORD-1019,Kampala Mini Mart,Mukono,Nile Special 500Ml,10,36000,Mobile Money,Daniel,360000
+2026-11-04,ORD-1020,Njeru Kiosk,Mukono,Rwenzori Water 500Ml,20,12000,Cash,Brian,240000
+2026-10-03,ORD-1021,Mbale Supermarket,Jinja,Novida 300Ml,10,21000,Credit,Amina,210000
+2026-09-16,ORD-1022,Mbale Supermarket,Gulu,Fanta Orange 300Ml,20,23000,Mobile Money,Brian,460000
+2026-10-01,ORD-1023,Kawempe Shop,Mukono,Coca-Cola 300Ml,10,24000,Credit,Ivan,240000
+2026-09-06,ORD-1024,Wandegeya Shop,Mbarara,Fanta Orange 300Ml,25,23000,Credit,Grace,575000
+2026-09-21,ORD-1025,Wandegeya Shop,Mukono,Nile Special 500Ml,10,36000,Mobile Money,Brian,360000
+2026-10-22,ORD-1026,Lira Wholesalers,Lira,Nile Special 500Ml,5,36000,Mobile Money,Ivan,180000
+2026-09-26,ORD-1027,Ntinda Mart,Masaka,Fanta Orange 300Ml,10,23000,Cash,Sarah,230000
+2026-11-12,ORD-1028,Seeta Stores,Wakiso,Fanta Orange 300Ml,10,23000,Cash,Sarah,230000
+2026-09-11,ORD-1029,Mbarara Depot,Mbarara,Mirinda 300Ml,15,22000,Cash,Grace,330000
+2026-10-03,ORD-1030,Iganga Traders,Wakiso,Nile Special 500Ml,5,36000,Cash,Brian,180000
+2026-09-21,ORD-1031,Kira Depot,Mbarara,Nile Special 500Ml,15,36000,Cash,Ivan,540000
+2026-09-16,ORD-1032,Kira Depot,Mbarara,Nile Special 500Ml,20,36000,Cash,Sarah,720000
+2026-09-14,ORD-1033,Gulu Corner Shop,Jinja,Mirinda 300Ml,5,22000,Cash,Sarah,110000
+2026-10-23,ORD-1034,Iganga Traders,Mbarara,Stoney 300Ml,20,24000,Mobile Money,Amina,480000
+2026-10-13,ORD-1035,Soroti Mart,Mbale,Sprite 300Ml,20,23000,Mobile Money,Brian,460000
+2026-10-01,ORD-1036,Lira Wholesalers,Mbarara,Coca-Cola 300Ml,30,24000,Cash,Ivan,720000
+2026-09-14,ORD-1037,Entebbe Kiosk,Wakiso,Pepsi 300Ml,5,23000,Cash,Brian,115000
+2026-09-07,ORD-1038,Mukono Traders,Wakiso,Sprite 300Ml,25,23000,Cash,Amina,575000
+2026-10-03,ORD-1039,Jinja Wholesale,Jinja,Coca-Cola 300Ml,25,24000,Cash,Ivan,600000
+2026-11-03,ORD-1040,Iganga Traders,Kampala,Novida 300Ml,15,21000,Cash,Grace,315000
+2026-11-19,ORD-1041,Wandegeya Shop,Jinja,Novida 300Ml,10,21000,Mobile Money,Grace,210000
+2026-11-04,ORD-1042,Nansana Traders,Entebbe,Mirinda 300Ml,25,22000,Mobile Money,Ivan,550000
+2026-11-11,ORD-1043,Gulu Corner Shop,Entebbe,Pepsi 300Ml,50,23000,Cash,Brian,1150000
+2026-10-27,ORD-1044,Soroti Mart,Mbarara,Stoney 300Ml,5,24000,Cash,Amina,120000
+2026-10-04,ORD-1045,Iganga Traders,Mukono,Rwenzori Water 500Ml,25,12000,Cash,Daniel,300000
+2026-09-18,ORD-1046,Ntinda Mart,Masaka,Stoney 300Ml,25,24000,Cash,Amina,600000
+2026-10-17,ORD-1047,Ntinda Mart,Gulu,Novida 300Ml,30,21000,Cash,Ivan,630000
+2026-09-21,ORD-1048,Nansana Traders,Mukono,Mirinda 300Ml,10,22000,Cash,Amina,220000
+2026-10-22,ORD-1049,Mbarara Depot,Entebbe,Fanta Orange 300Ml,40,23000,Mobile Money,Grace,920000
+2026-10-26,ORD-1050,Mukono Traders,Lira,Sprite 300Ml,15,23000,Credit,Sarah,345000
+2026-09-09,ORD-1051,Bweyogerere Shop,Mukono,Coca-Cola 300Ml,15,24000,Credit,Brian,360000
+2026-11-18,ORD-1052,Lira Wholesalers,Kampala,Mirinda 300Ml,5,22000,Mobile Money,Amina,110000
+2026-11-27,ORD-1053,Mbarara Depot,Wakiso,Coca-Cola 300Ml,30,24000,Mobile Money,Ivan,720000
+2026-11-06,ORD-1054,Nansana Traders,Mbarara,Fanta Orange 300Ml,20,23000,Cash,Amina,460000
+2026-11-13,ORD-1055,Gulu Corner Shop,Kampala,Sprite 300Ml,10,23000,Mobile Money,Brian,230000
+2026-10-03,ORD-1056,Seeta Stores,Gulu,Pepsi 300Ml,30,23000,Cash,Ivan,690000
+2026-10-02,ORD-1057,Iganga Traders,Wakiso,Fanta Orange 300Ml,40,23000,Credit,Grace,920000
+2026-10-01,ORD-1058,Entebbe Kiosk,Mbale,Bell Lager 500Ml,40,35000,Credit,Brian,1400000
+2026-11-20,ORD-1059,Kira Depot,Gulu,Bell Lager 500Ml,5,35000,Cash,Amina,175000
+2026-10-16,ORD-1060,Wandegeya Shop,Jinja,Rwenzori Water 500Ml,25,12000,Mobile Money,Brian,300000
+2026-10-19,ORD-1061,Kampala Mini Mart,Wakiso,Fanta Orange 300Ml,30,23000,Mobile Money,Grace,690000
+2026-09-02,ORD-1062,Lira Wholesalers,Entebbe,Coca-Cola 300Ml,15,24000,Credit,Ivan,360000
+2026-09-04,ORD-1063,Nansana Traders,Mukono,Coca-Cola 300Ml,5,24000,Mobile Money,Sarah,120000
+2026-10-13,ORD-1064,Lira Wholesalers,Masaka,Stoney 300Ml,5,24000,Mobile Money,Ivan,120000
+2026-11-06,ORD-1065,Seeta Stores,Entebbe,Fanta Orange 300Ml,15,23000,Cash,Brian,345000
+2026-10-25,ORD-1066,Bweyogerere Shop,Entebbe,Coca-Cola 300Ml,10,24000,Mobile Money,Sarah,240000
+2026-10-08,ORD-1067,Nakasero Kiosk,Mukono,Bell Lager 500Ml,15,35000,Cash,Daniel,525000
+2026-11-05,ORD-1068,Lira Wholesalers,Gulu,Novida 300Ml,10,21000,Cash,Sarah,210000
+2026-09-23,ORD-1069,Mbarara Depot,Mukono,Novida 300Ml,5,21000,Cash,Grace,105000
+2026-11-15,ORD-1070,Lira Wholesalers,Masaka,Rwenzori Water 500Ml,60,12000,Mobile Money,Daniel,720000
+2026-11-05,ORD-1071,Bweyogerere Shop,Jinja,Rwenzori Water 500Ml,50,12000,Mobile Money,Sarah,600000
+2026-09-05,ORD-1072,Entebbe Kiosk,Mukono,Sprite 300Ml,10,23000,Credit,Ivan,230000
+2026-11-20,ORD-1073,Wandegeya Shop,Entebbe,Coca-Cola 300Ml,5,24000,Cash,Amina,120000
+2026-11-28,ORD-1074,Kampala Mini Mart,Masaka,Pepsi 300Ml,5,23000,Mobile Money,Sarah,115000
+2026-09-08,ORD-1075,Mukono Traders,Mukono,Novida 300Ml,25,21000,Cash,Brian,525000
+2026-10-08,ORD-1076,Kampala Mini Mart,Mukono,Bell Lager 500Ml,15,35000,Cash,Amina,525000
+2026-10-02,ORD-1077,Iganga Traders,Mukono,Mirinda 300Ml,40,22000,Cash,Grace,880000
+2026-11-01,ORD-1078,Kampala Mini Mart,Jinja,Sprite 300Ml,25,23000,Cash,Sarah,575000
+2026-11-05,ORD-1079,Soroti Mart,Gulu,Stoney 300Ml,10,24000,Cash,Ivan,240000
+2026-10-15,ORD-1080,Lira Wholesalers,Wakiso,Sprite 300Ml,25,23000,Mobile Money,Grace,575000
+2026-09-10,ORD-1081,Ntinda Mart,Masaka,Bell Lager 500Ml,20,35000,Cash,Brian,700000
+2026-10-15,ORD-1082,Entebbe Kiosk,Jinja,Bell Lager 500Ml,30,35000,Mobile Money,Brian,1050000
+2026-09-19,ORD-1083,Mukono Traders,Mbale,Bell Lager 500Ml,30,35000,Cash,Amina,1050000
+2026-10-22,ORD-1084,Masaka Stores,Mbarara,Nile Special 500Ml,10,36000,Cash,Grace,360000
+2026-10-11,ORD-1085,Kawempe Shop,Wakiso,Rwenzori Water 500Ml,10,12000,Credit,Sarah,120000
+2026-09-07,ORD-1086,Njeru Kiosk,Masaka,Sprite 300Ml,15,23000,Mobile Money,Amina,345000
+2026-11-17,ORD-1087,Iganga Traders,Masaka,Sprite 300Ml,15,23000,Cash,Daniel,345000
+2026-10-17,ORD-1088,Seeta Stores,Kampala,Bell Lager 500Ml,20,35000,Cash,Sarah,700000
+2026-11-04,ORD-1089,Nansana Traders,Mbale,Coca-Cola 300Ml,10,24000,Mobile Money,Amina,240000
+2026-09-28,ORD-1090,Mbale Supermarket,Masaka,Pepsi 300Ml,30,23000,Cash,Ivan,690000
+2026-09-01,ORD-1091,Mukono Traders,Masaka,Bell Lager 500Ml,5,35000,Credit,Sarah,175000
+2026-09-23,ORD-1092,Iganga Traders,Mbale,Pepsi 300Ml,5,23000,Mobile Money,Grace,115000
+2026-11-01,ORD-1093,Soroti Mart,Lira,Mirinda 300Ml,10,22000,Mobile Money,Sarah,220000
+2026-11-09,ORD-1094,Entebbe Kiosk,Mukono,Pepsi 300Ml,30,23000,Mobile Money,Daniel,690000
+2026-11-17,ORD-1095,Lira Wholesalers,Entebbe,Pepsi 300Ml,5,23000,Cash,Brian,115000
+2026-10-13,ORD-1096,Mbarara Depot,Gulu,Pepsi 300Ml,10,23000,Cash,Ivan,230000
+2026-10-26,ORD-1097,Mbale Supermarket,Gulu,Nile Special 500Ml,5,36000,Cash,Ivan,180000
+2026-11-07,ORD-1098,Nakasero Kiosk,Lira,Stoney 300Ml,40,24000,Cash,Daniel,960000
+2026-09-21,ORD-1099,Gulu Corner Shop,Mbarara,Sprite 300Ml,25,23000,Mobile Money,Sarah,575000
+2026-10-15,ORD-1100,Iganga Traders,Mbarara,Bell Lager 500Ml,50,35000,Mobile Money,Daniel,1750000
+2026-11-27,ORD-1101,Lira Wholesalers,Wakiso,Pepsi 300Ml,20,23000,Mobile Money,Amina,460000
+2026-09-03,ORD-1102,Kawempe Shop,Mukono,Pepsi 300Ml,25,23000,Credit,Amina,575000
+2026-09-10,ORD-1103,Jinja Wholesale,Masaka,Novida 300Ml,15,21000,Mobile Money,Sarah,315000
+2026-11-18,ORD-1104,Kira Depot,Lira,Novida 300Ml,20,21000,Credit,Brian,420000
+2026-10-26,ORD-1105,Njeru Kiosk,Mbarara,Nile Special 500Ml,5,36000,Mobile Money,Grace,180000
+2026-11-18,ORD-1106,Jinja Wholesale,Masaka,Stoney 300Ml,20,24000,Mobile Money,Brian,480000
+2026-11-12,ORD-1107,Kampala Mini Mart,Kampala,Nile Special 500Ml,10,36000,Credit,Brian,360000
+2026-11-02,ORD-1108,Wandegeya Shop,Wakiso,Nile Special 500Ml,15,36000,Cash,Sarah,540000
+2026-10-17,ORD-1109,Gulu Corner Shop,Masaka,Mirinda 300Ml,15,22000,Mobile Money,Amina,330000
+2026-09-03,ORD-1110,Nansana Traders,Jinja,Bell Lager 500Ml,10,35000,Cash,Amina,350000
+2026-10-04,ORD-1111,Nansana Traders,Mbarara,Stoney 300Ml,25,24000,Mobile Money,Sarah,600000
+2026-10-25,ORD-1112,Ntinda Mart,Masaka,Nile Special 500Ml,60,36000,Cash,Daniel,2160000
+2026-09-26,ORD-1113,Seeta Stores,Mukono,Novida 300Ml,10,21000,Mobile Money,Grace,210000
+2026-11-27,ORD-1114,Mbarara Depot,Wakiso,Stoney 300Ml,15,24000,Mobile Money,Ivan,360000
+2026-10-09,ORD-1115,Masaka Stores,Wakiso,Sprite 300Ml,20,23000,Cash,Brian,460000
+2026-11-09,ORD-1116,Jinja Wholesale,Wakiso,Bell Lager 500Ml,50,35000,Cash,Brian,1750000
+2026-09-28,ORD-1117,Wandegeya Shop,Wakiso,Mirinda 300Ml,60,22000,Cash,Brian,1320000
+2026-10-13,ORD-1118,Kira Depot,Mukono,Coca-Cola 300Ml,30,24000,Mobile Money,Daniel,720000
+2026-09-21,ORD-1119,Iganga Traders,Gulu,Stoney 300Ml,5,24000,Credit,Brian,120000
+2026-09-11,ORD-1120,Gulu Corner Shop,Wakiso,Mirinda 300Ml,25,22000,Cash,Ivan,550000
+2026-10-17,ORD-1121,Mbarara Depot,Wakiso,Novida 300Ml,20,21000,Cash,Brian,420000
+2026-10-02,ORD-1122,Seeta Stores,Jinja,Mirinda 300Ml,5,22000,Mobile Money,Amina,110000
+2026-10-01,ORD-1123,Mukono Traders,Wakiso,Rwenzori Water 500Ml,20,12000,Mobile Money,Grace,240000
+2026-11-07,ORD-1124,Nakasero Kiosk,Mukono,Coca-Cola 300Ml,10,24000,Credit,Amina,240000
+2026-09-09,ORD-1125,Lira Wholesalers,Jinja,Nile Special 500Ml,15,36000,Cash,Amina,540000
+2026-11-24,ORD-1126,Wandegeya Shop,Mbarara,Mirinda 300Ml,40,22000,Cash,Brian,880000
+2026-11-15,ORD-1127,Kira Depot,Kampala,Pepsi 300Ml,10,23000,Mobile Money,Grace,230000
+2026-09-17,ORD-1128,Wandegeya Shop,Wakiso,Mirinda 300Ml,10,22000,Cash,Amina,220000
+2026-09-07,ORD-1129,Nakasero Kiosk,Jinja,Coca-Cola 300Ml,20,24000,Mobile Money,Daniel,480000
+2026-11-17,ORD-1130,Ntinda Mart,Wakiso,Bell Lager 500Ml,15,35000,Mobile Money,Grace,525000
+2026-11-08,ORD-1131,Kira Depot,Entebbe,Rwenzori Water 500Ml,25,12000,Mobile Money,Grace,300000
+2026-11-10,ORD-1132,Kampala Mini Mart,Kampala,Bell Lager 500Ml,5,35000,Credit,Brian,175000
+2026-10-02,ORD-1133,Seeta Stores,Lira,Rwenzori Water 500Ml,20,12000,Credit,Ivan,240000
+2026-11-06,ORD-1134,Mbale Supermarket,Mbale,Novida 300Ml,50,21000,Mobile Money,Sarah,1050000
+2026-11-15,ORD-1135,Masaka Stores,Jinja,Nile Special 500Ml,20,36000,Cash,Sarah,720000
+2026-09-22,ORD-1136,Mukono Traders,Entebbe,Nile Special 500Ml,20,36000,Mobile Money,Ivan,720000
+2026-11-23,ORD-1137,Masaka Stores,Gulu,Fanta Orange 300Ml,10,23000,Mobile Money,Grace,230000
+2026-09-03,ORD-1138,Soroti Mart,Kampala,Rwenzori Water 500Ml,5,12000,Mobile Money,Grace,60000
+2026-10-20,ORD-1139,Mukono Traders,Mukono,Bell Lager 500Ml,20,35000,Credit,Brian,700000
+2026-11-07,ORD-1140,Mbale Supermarket,Lira,Stoney 300Ml,60,24000,Credit,Amina,1440000
+2026-09-08,ORD-1141,Jinja Wholesale,Mbale,Sprite 300Ml,40,23000,Credit,Ivan,920000
+2026-10-22,ORD-1142,Nakasero Kiosk,Jinja,Bell Lager 500Ml,20,35000,Credit,Ivan,700000
+2026-10-08,ORD-1143,Nansana Traders,Mbale,Bell Lager 500Ml,15,35000,Cash,Ivan,525000
+2026-10-09,ORD-1144,Soroti Mart,Masaka,Coca-Cola 300Ml,15,24000,Cash,Daniel,360000
+2026-11-05,ORD-1145,Kawempe Shop,Masaka,Mirinda 300Ml,25,22000,Mobile Money,Grace,550000
+2026-09-02,ORD-1146,Jinja Wholesale,Jinja,Novida 300Ml,20,21000,Credit,Ivan,420000
+2026-09-19,ORD-1147,Njeru Kiosk,Wakiso,Stoney 300Ml,15,24000,Credit,Daniel,360000
+2026-10-12,ORD-1148,Njeru Kiosk,Jinja,Rwenzori Water 500Ml,5,12000,Cash,Ivan,60000
+2026-10-05,ORD-1149,Njeru Kiosk,Kampala,Rwenzori Water 500Ml,10,12000,Cash,Brian,120000
+2026-11-08,ORD-1150,Kira Depot,Masaka,Coca-Cola 300Ml,5,24000,Credit,Ivan,120000
+2026-10-28,ORD-1151,Ntinda Mart,Gulu,Pepsi 300Ml,60,23000,Mobile Money,Ivan,1380000
+2026-09-11,ORD-1152,Njeru Kiosk,Gulu,Sprite 300Ml,20,23000,Credit,Daniel,460000
+2026-11-01,ORD-1153,Gulu Corner Shop,Mbale,Bell Lager 500Ml,10,35000,Mobile Money,Daniel,350000
+2026-10-25,ORD-1154,Mbale Supermarket,Kampala,Coca-Cola 300Ml,10,24000,Mobile Money,Brian,240000
+2026-11-09,ORD-1155,Kawempe Shop,Masaka,Fanta Orange 300Ml,20,23000,Cash,Ivan,460000
+2026-09-04,ORD-1156,Lira Wholesalers,Wakiso,Nile Special 500Ml,30,36000,Cash,Ivan,1080000
+2026-11-25,ORD-1157,Mukono Traders,Jinja,Sprite 300Ml,40,23000,Cash,Grace,920000
+2026-11-15,ORD-1158,Mukono Traders,Lira,Fanta Orange 300Ml,20,23000,Credit,Sarah,460000
+2026-09-12,ORD-1159,Mukono Traders,Mbale,Stoney 300Ml,25,24000,Cash,Sarah,600000
+2026-11-01,ORD-1160,Masaka Stores,Mbale,Bell Lager 500Ml,15,35000,Mobile Money,Brian,525000
+2026-10-10,ORD-1161,Iganga Traders,Kampala,Bell Lager 500Ml,25,35000,Credit,Brian,875000
+2026-11-19,ORD-1162,Nakasero Kiosk,Mbale,Sprite 300Ml,5,23000,Mobile Money,Ivan,115000
+2026-09-16,ORD-1163,Nakasero Kiosk,Mbale,Mirinda 300Ml,20,22000,Cash,Ivan,440000
+2026-11-10,ORD-1164,Iganga Traders,Entebbe,Rwenzori Water 500Ml,15,12000,Mobile Money,Sarah,180000
+2026-10-07,ORD-1165,Mbarara Depot,Kampala,Sprite 300Ml,5,23000,Cash,Grace,115000
+2026-10-28,ORD-1166,Kawempe Shop,Mbarara,Pepsi 300Ml,20,23000,Cash,Daniel,460000
+2026-09-02,ORD-1167,Mbale Supermarket,Gulu,Nile Special 500Ml,15,36000,Mobile Money,Brian,540000
+2026-11-13,ORD-1168,Seeta Stores,Lira,Novida 300Ml,10,21000,Cash,Grace,210000
+2026-10-13,ORD-1169,Kampala Mini Mart,Masaka,Nile Special 500Ml,15,36000,Credit,Ivan,540000
+2026-09-22,ORD-1170,Nansana Traders,Kampala,Pepsi 300Ml,25,23000,Cash,Brian,575000
+2026-10-09,ORD-1171,Mukono Traders,Entebbe,Mirinda 300Ml,10,22000,Credit,Sarah,220000
+2026-11-11,ORD-1172,Njeru Kiosk,Jinja,Rwenzori Water 500Ml,20,12000,Mobile Money,Sarah,240000
+2026-11-14,ORD-1173,Nakasero Kiosk,Mbale,Rwenzori Water 500Ml,5,12000,Cash,Daniel,60000
+2026-10-20,ORD-1174,Nansana Traders,Entebbe,Pepsi 300Ml,20,23000,Cash,Sarah,460000
+2026-11-20,ORD-1175,Nakasero Kiosk,Gulu,Fanta Orange 300Ml,50,23000,Mobile Money,Grace,1150000
+2026-09-12,ORD-1176,Iganga Traders,Gulu,Sprite 300Ml,15,23000,Cash,Ivan,345000
+2026-11-10,ORD-1177,Iganga Traders,Wakiso,Novida 300Ml,5,21000,Cash,Ivan,105000
+2026-09-14,ORD-1178,Gulu Corner Shop,Kampala,Fanta Orange 300Ml,10,23000,Cash,Ivan,230000
+2026-10-28,ORD-1179,Gulu Corner Shop,Mbarara,Rwenzori Water 500Ml,15,12000,Mobile Money,Sarah,180000
+2026-11-05,ORD-1180,Bweyogerere Shop,Mbale,Rwenzori Water 500Ml,50,12000,Mobile Money,Brian,600000
+2026-09-05,ORD-1181,Ntinda Mart,Lira,Coca-Cola 300Ml,10,24000,Cash,Amina,240000
+2026-09-28,ORD-1182,Kira Depot,Mbale,Mirinda 300Ml,30,22000,Mobile Money,Daniel,660000
+2026-10-20,ORD-1183,Masaka Stores,Lira,Rwenzori Water 500Ml,15,12000,Credit,Brian,180000
+2026-10-01,ORD-1184,Mbale Supermarket,Masaka,Stoney 300Ml,50,24000,Cash,Amina,1200000
+2026-09-24,ORD-1185,Lira Wholesalers,Kampala,Fanta Orange 300Ml,5,23000,Mobile Money,Daniel,115000
+2026-09-24,ORD-1186,Soroti Mart,Mbarara,Coca-Cola 300Ml,50,24000,Mobile Money,Daniel,1200000
+2026-09-11,ORD-1187,Kira Depot,Gulu,Stoney 300Ml,5,24000,Credit,Amina,120000
+2026-11-15,ORD-1188,Njeru Kiosk,Jinja,Pepsi 300Ml,5,23000,Cash,Grace,115000
+2026-09-08,ORD-1189,Nakasero Kiosk,Mbarara,Pepsi 300Ml,20,23000,Cash,Amina,460000
+2026-11-23,ORD-1190,Kawempe Shop,Lira,Novida 300Ml,15,21000,Cash,Sarah,315000
+2026-09-21,ORD-1191,Ntinda Mart,Mbale,Fanta Orange 300Ml,20,23000,Cash,Sarah,460000
+2026-11-08,ORD-1192,Ntinda Mart,Gulu,Nile Special 500Ml,10,36000,Cash,Ivan,360000
+2026-11-20,ORD-1193,Jinja Wholesale,Mukono,Pepsi 300Ml,10,23000,Mobile Money,Daniel,230000
+2026-09-19,ORD-1194,Mbale Supermarket,Mbale,Nile Special 500Ml,25,36000,Mobile Money,Amina,900000
+2026-11-03,ORD-1195,Entebbe Kiosk,Mukono,Coca-Cola 300Ml,10,24000,Mobile Money,Sarah,240000
+2026-10-27,ORD-1196,Kawempe Shop,Entebbe,Pepsi 300Ml,15,23000,Mobile Money,Sarah,345000
+2026-11-21,ORD-1197,Mukono Traders,Mukono,Novida 300Ml,20,21000,Cash,Grace,420000
+2026-11-24,ORD-1198,Entebbe Kiosk,Mbarara,Rwenzori Water 500Ml,20,12000,Mobile Money,Grace,240000
+2026-09-13,ORD-1199,Kira Depot,Mbale,Sprite 300Ml,15,23000,Cash,Grace,345000
+2026-10-24,ORD-1200,Nansana Traders,Mukono,Pepsi 300Ml,20,23000,Cash,Ivan,460000
+2026-11-26,ORD-1201,Seeta Stores,Jinja,Rwenzori Water 500Ml,10,12000,Cash,Brian,120000
+2026-10-17,ORD-1202,Bweyogerere Shop,Kampala,Novida 300Ml,50,21000,Cash,Sarah,1050000
+2026-11-07,ORD-1203,Ntinda Mart,Mbarara,Novida 300Ml,50,21000,Mobile Money,Sarah,1050000
+2026-11-13,ORD-1204,Iganga Traders,Mukono,Rwenzori Water 500Ml,15,12000,Cash,Ivan,180000
+2026-10-21,ORD-1205,Njeru Kiosk,Jinja,Stoney 300Ml,50,24000,Credit,Amina,1200000
+2026-09-09,ORD-1206,Kawempe Shop,Entebbe,Rwenzori Water 500Ml,10,12000,Cash,Sarah,120000
+2026-09-03,ORD-1207,Ntinda Mart,Masaka,Nile Special 500Ml,40,36000,Cash,Amina,1440000
+2026-10-24,ORD-1208,Mbarara Depot,Entebbe,Sprite 300Ml,20,23000,Credit,Brian,460000
+2026-11-11,ORD-1209,Nansana Traders,Mbale,Sprite 300Ml,5,23000,Mobile Money,Brian,115000
+2026-11-05,ORD-1210,Kawempe Shop,Mbarara,Fanta Orange 300Ml,25,23000,Cash,Amina,575000
+2026-09-21,ORD-1211,Nakasero Kiosk,Entebbe,Sprite 300Ml,15,23000,Cash,Daniel,345000
+2026-09-22,ORD-1212,Jinja Wholesale,Gulu,Coca-Cola 300Ml,20,24000,Credit,Amina,480000
+2026-11-02,ORD-1213,Entebbe Kiosk,Gulu,Fanta Orange 300Ml,20,23000,Credit,Daniel,460000
+2026-11-07,ORD-1214,Bweyogerere Shop,Jinja,Mirinda 300Ml,10,22000,Credit,Grace,220000
+2026-09-09,ORD-1215,Wandegeya Shop,Lira,Bell Lager 500Ml,60,35000,Credit,Amina,2100000
+2026-10-03,ORD-1216,Iganga Traders,Mbale,Rwenzori Water 500Ml,15,12000,Cash,Grace,180000
+2026-10-24,ORD-1217,Nansana Traders,Mbarara,Novida 300Ml,20,21000,Mobile Money,Brian,420000
+2026-10-06,ORD-1218,Mbarara Depot,Mukono,Pepsi 300Ml,10,23000,Cash,Amina,230000
+2026-09-08,ORD-1219,Masaka Stores,Mbarara,Mirinda 300Ml,25,22000,Credit,Sarah,550000
+2026-09-01,ORD-1220,Jinja Wholesale,Wakiso,Nile Special 500Ml,5,36000,Mobile Money,Amina,180000
+2026-09-20,ORD-1221,Mbarara Depot,Mbarara,Pepsi 300Ml,10,23000,Mobile Money,Daniel,230000
+2026-11-25,ORD-1222,Kira Depot,Entebbe,Pepsi 300Ml,30,23000,Mobile Money,Brian,690000
+2026-09-21,ORD-1223,Kira Depot,Entebbe,Fanta Orange 300Ml,5,23000,Mobile Money,Amina,115000
+2026-11-11,ORD-1224,Gulu Corner Shop,Wakiso,Fanta Orange 300Ml,5,23000,Cash,Grace,115000
+2026-09-08,ORD-1225,Wandegeya Shop,Mukono,Nile Special 500Ml,10,36000,Mobile Money,Ivan,360000
+2026-10-14,ORD-1226,Iganga Traders,Mbale,Sprite 300Ml,30,23000,Credit,Daniel,690000
+2026-09-27,ORD-1227,Iganga Traders,Gulu,Pepsi 300Ml,15,23000,Credit,Sarah,345000
+2026-10-17,ORD-1228,Nansana Traders,Lira,Novida 300Ml,15,21000,Credit,Brian,315000
+2026-11-28,ORD-1229,Bweyogerere Shop,Entebbe,Sprite 300Ml,60,23000,Cash,Sarah,1380000
+2026-09-04,ORD-1230,Lira Wholesalers,Entebbe,Bell Lager 500Ml,10,35000,Cash,Amina,350000
+2026-09-09,ORD-1231,Kira Depot,Masaka,Sprite 300Ml,5,23000,Cash,Amina,115000
+2026-09-12,ORD-1232,Jinja Wholesale,Wakiso,Fanta Orange 300Ml,10,23000,Mobile Money,Amina,230000
+2026-11-09,ORD-1233,Bweyogerere Shop,Kampala,Novida 300Ml,20,21000,Cash,Sarah,420000
+2026-10-15,ORD-1234,Soroti Mart,Jinja,Novida 300Ml,10,21000,Mobile Money,Daniel,210000
+2026-09-07,ORD-1235,Masaka Stores,Mukono,Sprite 300Ml,15,23000,Mobile Money,Sarah,345000
+2026-09-25,ORD-1236,Kampala Mini Mart,Gulu,Pepsi 300Ml,15,23000,Mobile Money,Ivan,345000
+2026-10-08,ORD-1237,Nansana Traders,Jinja,Fanta Orange 300Ml,15,23000,Cash,Daniel,345000
+2026-11-01,ORD-1238,Masaka Stores,Mbarara,Stoney 300Ml,15,24000,Cash,Ivan,360000
+2026-09-17,ORD-1239,Nansana Traders,Mbale,Bell Lager 500Ml,20,35000,Credit,Ivan,700000
+2026-11-13,ORD-1240,Kawempe Shop,Mukono,Coca-Cola 300Ml,15,24000,Mobile Money,Amina,360000
+2026-11-07,ORD-1241,Seeta Stores,Entebbe,Stoney 300Ml,25,24000,Mobile Money,Brian,600000
+2026-09-04,ORD-1242,Seeta Stores,Wakiso,Coca-Cola 300Ml,15,24000,Cash,Brian,360000
+2026-10-09,ORD-1243,Nansana Traders,Entebbe,Nile Special 500Ml,15,36000,Mobile Money,Sarah,540000
+2026-09-07,ORD-1244,Mbale Supermarket,Mbarara,Fanta Orange 300Ml,25,23000,Credit,Amina,575000
+2026-10-03,ORD-1245,Mbarara Depot,Lira,Coca-Cola 300Ml,5,24000,Credit,Sarah,120000
+2026-11-04,ORD-1246,Nakasero Kiosk,Entebbe,Fanta Orange 300Ml,5,23000,Cash,Daniel,115000
+2026-11-15,ORD-1247,Mukono Traders,Masaka,Novida 300Ml,15,21000,Cash,Brian,315000
+2026-09-05,ORD-1248,Entebbe Kiosk,Masaka,Nile Special 500Ml,5,36000,Mobile Money,Grace,180000
+2026-09-15,ORD-1249,Mbarara Depot,Mbarara,Coca-Cola 300Ml,5,24000,Mobile Money,Grace,120000
+2026-09-18,ORD-1250,Nansana Traders,Masaka,Mirinda 300Ml,10,22000,Cash,Daniel,220000
+2026-09-18,ORD-1251,Entebbe Kiosk,Mbarara,Rwenzori Water 500Ml,25,12000,Cash,Daniel,300000
+2026-11-04,ORD-1252,Seeta Stores,Kampala,Pepsi 300Ml,30,23000,Cash,Sarah,690000
+2026-10-05,ORD-1253,Wandegeya Shop,Wakiso,Novida 300Ml,20,21000,Cash,Ivan,420000
+2026-09-17,ORD-1254,Wandegeya Shop,Mbarara,Mirinda 300Ml,10,22000,Cash,Brian,220000
+2026-10-19,ORD-1255,Jinja Wholesale,Wakiso,Coca-Cola 300Ml,25,24000,Mobile Money,Grace,600000
+2026-11-05,ORD-1256,Lira Wholesalers,Mbarara,Sprite 300Ml,40,23000,Mobile Money,Ivan,920000
+2026-11-20,ORD-1257,Kawempe Shop,Gulu,Novida 300Ml,30,21000,Mobile Money,Sarah,630000
+2026-10-26,ORD-1258,Iganga Traders,Kampala,Sprite 300Ml,10,23000,Mobile Money,Daniel,230000
+2026-11-27,ORD-1259,Mbale Supermarket,Jinja,Pepsi 300Ml,15,23000,Credit,Amina,345000
+2026-10-01,ORD-1260,Kira Depot,Gulu,Bell Lager 500Ml,5,35000,Mobile Money,Sarah,175000
+2026-11-11,ORD-1261,Masaka Stores,Lira,Fanta Orange 300Ml,25,23000,Cash,Sarah,575000
+2026-11-15,ORD-1262,Wandegeya Shop,Masaka,Fanta Orange 300Ml,60,23000,Mobile Money,Amina,1380000
+2026-10-15,ORD-1263,Mukono Traders,Masaka,Mirinda 300Ml,5,22000,Mobile Money,Amina,110000
+2026-11-14,ORD-1264,Ntinda Mart,Gulu,Sprite 300Ml,15,23000,Credit,Brian,345000
+2026-09-19,ORD-1265,Mbarara Depot,Masaka,Rwenzori Water 500Ml,10,12000,Cash,Brian,120000
+2026-11-24,ORD-1266,Gulu Corner Shop,Masaka,Pepsi 300Ml,10,23000,Mobile Money,Amina,230000
+2026-10-21,ORD-1267,Entebbe Kiosk,Mukono,Mirinda 300Ml,10,22000,Mobile Money,Sarah,220000
+2026-09-18,ORD-1268,Mukono Traders,Jinja,Pepsi 300Ml,25,23000,Cash,Brian,575000
+2026-10-14,ORD-1269,Seeta Stores,Wakiso,Pepsi 300Ml,5,23000,Mobile Money,Brian,115000
+2026-11-22,ORD-1270,Lira Wholesalers,Masaka,Rwenzori Water 500Ml,40,12000,Credit,Daniel,480000
+2026-09-27,ORD-1271,Mbarara Depot,Jinja,Pepsi 300Ml,10,23000,Cash,Grace,230000
+2026-11-17,ORD-1272,Bweyogerere Shop,Kampala,Stoney 300Ml,5,24000,Cash,Ivan,120000
+2026-11-05,ORD-1273,Soroti Mart,Kampala,Coca-Cola 300Ml,10,24000,Mobile Money,Grace,240000
+2026-11-17,ORD-1274,Njeru Kiosk,Mbale,Mirinda 300Ml,15,22000,Mobile Money,Daniel,330000
+2026-10-28,ORD-1275,Masaka Stores,Wakiso,Nile Special 500Ml,25,36000,Mobile Money,Daniel,900000
+2026-11-22,ORD-1276,Gulu Corner Shop,Mbale,Coca-Cola 300Ml,25,24000,Cash,Daniel,600000
+2026-09-12,ORD-1277,Wandegeya Shop,Gulu,Mirinda 300Ml,25,22000,Mobile Money,Amina,550000
+2026-09-10,ORD-1278,Nakasero Kiosk,Mbarara,Mirinda 300Ml,10,22000,Cash,Grace,220000
+2026-11-03,ORD-1279,Lira Wholesalers,Gulu,Novida 300Ml,25,21000,Credit,Brian,525000
+2026-10-06,ORD-1280,Entebbe Kiosk,Kampala,Coca-Cola 300Ml,10,24000,Mobile Money,Sarah,240000
+2026-10-05,ORD-1281,Kawempe Shop,Mbarara,Rwenzori Water 500Ml,15,12000,Cash,Daniel,180000
+2026-11-13,ORD-1282,Mbale Supermarket,Mukono,Nile Special 500Ml,30,36000,Cash,Daniel,1080000
+2026-09-03,ORD-1283,Mukono Traders,Wakiso,Novida 300Ml,50,21000,Credit,Amina,1050000
+2026-09-24,ORD-1284,Entebbe Kiosk,Gulu,Sprite 300Ml,20,23000,Credit,Amina,460000
+2026-11-13,ORD-1285,Lira Wholesalers,Mbarara,Fanta Orange 300Ml,5,23000,Cash,Amina,115000
+2026-11-06,ORD-1286,Seeta Stores,Entebbe,Bell Lager 500Ml,25,35000,Credit,Grace,875000
+2026-10-11,ORD-1287,Nansana Traders,Wakiso,Bell Lager 500Ml,5,35000,Cash,Sarah,175000
+2026-11-18,ORD-1288,Lira Wholesalers,Mukono,Stoney 300Ml,10,24000,Mobile Money,Amina,240000
+2026-11-13,ORD-1289,Kawempe Shop,Gulu,Pepsi 300Ml,30,23000,Cash,Amina,690000
+2026-11-23,ORD-1290,Nakasero Kiosk,Wakiso,Nile Special 500Ml,10,36000,Mobile Money,Daniel,360000
+2026-10-02,ORD-1291,Kampala Mini Mart,Lira,Pepsi 300Ml,25,23000,Mobile Money,Amina,575000
+2026-09-24,ORD-1292,Entebbe Kiosk,Gulu,Pepsi 300Ml,25,23000,Credit,Ivan,575000
+2026-09-28,ORD-1293,Wandegeya Shop,Masaka,Bell Lager 500Ml,30,35000,Credit,Ivan,1050000
+2026-09-09,ORD-1294,Seeta Stores,Wakiso,Rwenzori Water 500Ml,15,12000,Mobile Money,Grace,180000
+2026-11-03,ORD-1295,Soroti Mart,Lira,Fanta Orange 300Ml,50,23000,Mobile Money,Brian,1150000
+2026-10-18,ORD-1296,Masaka Stores,Jinja,Coca-Cola 300Ml,10,24000,Cash,Amina,240000
+2026-09-02,ORD-1297,Wandegeya Shop,Jinja,Bell Lager 500Ml,10,35000,Cash,Daniel,350000
+2026-09-28,ORD-1298,Entebbe Kiosk,Mbale,Nile Special 500Ml,40,36000,Credit,Brian,1440000
+2026-09-08,ORD-1299,Bweyogerere Shop,Mbale,Novida 300Ml,10,21000,Credit,Amina,210000
+2026-10-24,ORD-1300,Wandegeya Shop,Jinja,Bell Lager 500Ml,5,35000,Mobile Money,Amina,175000
+2026-10-24,ORD-1301,Mbarara Depot,Mbarara,Sprite 300Ml,15,23000,Cash,Brian,345000
+2026-09-07,ORD-1302,Kawempe Shop,Jinja,Rwenzori Water 500Ml,5,12000,Cash,Grace,60000
+2026-11-05,ORD-1303,Kira Depot,Mbarara,Nile Special 500Ml,20,36000,Credit,Sarah,720000
+2026-10-16,ORD-1304,Entebbe Kiosk,Gulu,Bell Lager 500Ml,25,35000,Mobile Money,Daniel,875000
+2026-09-09,ORD-1305,Bweyogerere Shop,Lira,Coca-Cola 300Ml,50,24000,Mobile Money,Ivan,1200000
+2026-10-17,ORD-1306,Mbale Supermarket,Mukono,Coca-Cola 300Ml,25,24000,Cash,Daniel,600000
+2026-11-15,ORD-1307,Ntinda Mart,Entebbe,Nile Special 500Ml,5,36000,Cash,Grace,180000
+2026-11-03,ORD-1308,Mukono Traders,Mbale,Coca-Cola 300Ml,25,24000,Mobile Money,Grace,600000
+2026-10-19,ORD-1309,Iganga Traders,Lira,Sprite 300Ml,5,23000,Mobile Money,Amina,115000
+2026-11-19,ORD-1310,Iganga Traders,Gulu,Mirinda 300Ml,15,22000,Cash,Daniel,330000
+2026-11-25,ORD-1311,Mbale Supermarket,Mbale,Sprite 300Ml,20,23000,Cash,Daniel,460000
+2026-11-23,ORD-1312,Lira Wholesalers,Jinja,Fanta Orange 300Ml,20,23000,Cash,Grace,460000
+2026-10-01,ORD-1313,Kira Depot,Mbarara,Mirinda 300Ml,25,22000,Cash,Sarah,550000
+2026-10-02,ORD-1314,Iganga Traders,Jinja,Nile Special 500Ml,50,36000,Mobile Money,Ivan,1800000
+2026-09-24,ORD-1315,Seeta Stores,Entebbe,Pepsi 300Ml,50,23000,Cash,Brian,1150000
+2026-09-09,ORD-1316,Wandegeya Shop,Jinja,Mirinda 300Ml,10,22000,Cash,Amina,220000
+2026-11-02,ORD-1317,Bweyogerere Shop,Gulu,Bell Lager 500Ml,20,35000,Credit,Daniel,700000
+2026-10-20,ORD-1318,Bweyogerere Shop,Wakiso,Fanta Orange 300Ml,20,23000,Mobile Money,Amina,460000
+2026-11-16,ORD-1319,Iganga Traders,Jinja,Rwenzori Water 500Ml,10,12000,Cash,Brian,120000
+2026-10-27,ORD-1320,Ntinda Mart,Mbarara,Rwenzori Water 500Ml,50,12000,Cash,Amina,600000
+2026-10-07,ORD-1321,Entebbe Kiosk,Mukono,Coca-Cola 300Ml,20,24000,Mobile Money,Sarah,480000
+2026-11-17,ORD-1322,Bweyogerere Shop,Gulu,Stoney 300Ml,5,24000,Cash,Ivan,120000
+2026-10-27,ORD-1323,Ntinda Mart,Kampala,Stoney 300Ml,60,24000,Cash,Amina,1440000
+2026-11-15,ORD-1324,Mbale Supermarket,Kampala,Sprite 300Ml,5,23000,Cash,Brian,115000
+2026-11-26,ORD-1325,Iganga Traders,Wakiso,Coca-Cola 300Ml,20,24000,Mobile Money,Ivan,480000
+2026-11-03,ORD-1326,Entebbe Kiosk,Mbale,Stoney 300Ml,15,24000,Cash,Ivan,360000
+2026-10-25,ORD-1327,Nakasero Kiosk,Kampala,Nile Special 500Ml,10,36000,Mobile Money,Daniel,360000
+2026-10-06,ORD-1328,Nakasero Kiosk,Wakiso,Stoney 300Ml,15,24000,Mobile Money,Daniel,360000
+2026-10-13,ORD-1329,Bweyogerere Shop,Mbale,Sprite 300Ml,20,23000,Cash,Daniel,460000
+2026-10-18,ORD-1330,Njeru Kiosk,Gulu,Novida 300Ml,10,21000,Credit,Ivan,210000
+2026-11-19,ORD-1331,Soroti Mart,Kampala,Fanta Orange 300Ml,30,23000,Credit,Ivan,690000
+2026-09-23,ORD-1332,Seeta Stores,Lira,Mirinda 300Ml,10,22000,Cash,Amina,220000
+2026-09-13,ORD-1333,Kira Depot,Entebbe,Fanta Orange 300Ml,10,23000,Mobile Money,Amina,230000
+2026-09-09,ORD-1334,Mbale Supermarket,Jinja,Mirinda 300Ml,15,22000,Credit,Ivan,330000
+2026-11-18,ORD-1335,Entebbe Kiosk,Kampala,Rwenzori Water 500Ml,20,12000,Mobile Money,Daniel,240000
+2026-09-09,ORD-1336,Bweyogerere Shop,Mbale,Stoney 300Ml,20,24000,Mobile Money,Daniel,480000
+2026-10-15,ORD-1337,Njeru Kiosk,Mukono,Coca-Cola 300Ml,15,24000,Cash,Ivan,360000
+2026-11-02,ORD-1338,Jinja Wholesale,Mbale,Coca-Cola 300Ml,15,24000,Mobile Money,Daniel,360000
+2026-09-17,ORD-1339,Wandegeya Shop,Kampala,Nile Special 500Ml,15,36000,Mobile Money,Ivan,540000
+2026-09-26,ORD-1340,Kira Depot,Entebbe,Novida 300Ml,25,21000,Cash,Grace,525000
+2026-10-09,ORD-1341,Lira Wholesalers,Mukono,Nile Special 500Ml,15,36000,Cash,Sarah,540000
+2026-10-18,ORD-1342,Mbale Supermarket,Wakiso,Fanta Orange 300Ml,10,23000,Credit,Grace,230000
+2026-10-17,ORD-1343,Wandegeya Shop,Gulu,Pepsi 300Ml,15,23000,Cash,Sarah,345000
+2026-11-08,ORD-1344,Lira Wholesalers,Jinja,Nile Special 500Ml,15,36000,Credit,Amina,540000
+2026-10-28,ORD-1345,Kira Depot,Entebbe,Pepsi 300Ml,25,23000,Mobile Money,Brian,575000
+2026-11-03,ORD-1346,Seeta Stores,Mbale,Mirinda 300Ml,10,22000,Cash,Daniel,220000
+2026-10-26,ORD-1347,Ntinda Mart,Mbarara,Sprite 300Ml,30,23000,Mobile Money,Daniel,690000
+2026-09-13,ORD-1348,Nakasero Kiosk,Lira,Pepsi 300Ml,15,23000,Cash,Daniel,345000
+2026-11-18,ORD-1349,Kampala Mini Mart,Gulu,Coca-Cola 300Ml,10,24000,Mobile Money,Grace,240000
+2026-10-14,ORD-1350,Mbarara Depot,Lira,Sprite 300Ml,30,23000,Mobile Money,Brian,690000
+2026-11-12,ORD-1351,Wandegeya Shop,Kampala,Coca-Cola 300Ml,15,24000,Credit,Grace,360000
+2026-09-18,ORD-1352,Mbarara Depot,Masaka,Rwenzori Water 500Ml,15,12000,Cash,Daniel,180000
+2026-11-06,ORD-1353,Kira Depot,Lira,Sprite 300Ml,40,23000,Cash,Amina,920000
+2026-11-11,ORD-1354,Njeru Kiosk,Mbarara,Mirinda 300Ml,25,22000,Mobile Money,Grace,550000
+2026-09-15,ORD-1355,Iganga Traders,Mbarara,Stoney 300Ml,20,24000,Cash,Brian,480000
+2026-09-25,ORD-1356,Jinja Wholesale,Mbale,Sprite 300Ml,20,23000,Mobile Money,Ivan,460000
+2026-11-12,ORD-1357,Lira Wholesalers,Kampala,Pepsi 300Ml,20,23000,Credit,Daniel,460000
+2026-11-18,ORD-1358,Masaka Stores,Mbarara,Bell Lager 500Ml,50,35000,Cash,Sarah,1750000
+2026-09-07,ORD-1359,Nansana Traders,Masaka,Sprite 300Ml,15,23000,Cash,Grace,345000
+2026-11-01,ORD-1360,Ntinda Mart,Masaka,Nile Special 500Ml,10,36000,Cash,Ivan,360000
+2026-11-02,ORD-1361,Mbale Supermarket,Masaka,Sprite 300Ml,5,23000,Cash,Amina,115000
+2026-10-20,ORD-1362,Masaka Stores,Mbale,Nile Special 500Ml,40,36000,Credit,Grace,1440000
+2026-09-17,ORD-1363,Kawempe Shop,Mbarara,Nile Special 500Ml,20,36000,Credit,Brian,720000
+2026-11-19,ORD-1364,Entebbe Kiosk,Lira,Pepsi 300Ml,5,23000,Cash,Ivan,115000
+2026-10-05,ORD-1365,Mbale Supermarket,Masaka,Novida 300Ml,50,21000,Cash,Grace,1050000
+2026-11-28,ORD-1366,Mbarara Depot,Jinja,Coca-Cola 300Ml,15,24000,Credit,Sarah,360000
+2026-10-23,ORD-1367,Kira Depot,Lira,Mirinda 300Ml,15,22000,Cash,Amina,330000
+2026-10-10,ORD-1368,Kira Depot,Mbarara,Novida 300Ml,25,21000,Mobile Money,Grace,525000
+2026-11-15,ORD-1369,Soroti Mart,Mbale,Stoney 300Ml,10,24000,Cash,Ivan,240000
+2026-10-16,ORD-1370,Njeru Kiosk,Gulu,Novida 300Ml,15,21000,Cash,Grace,315000
+2026-10-08,ORD-1371,Mukono Traders,Gulu,Coca-Cola 300Ml,30,24000,Credit,Amina,720000
+2026-11-27,ORD-1372,Ntinda Mart,Masaka,Rwenzori Water 500Ml,5,12000,Cash,Sarah,60000
+2026-10-06,ORD-1373,Kawempe Shop,Entebbe,Bell Lager 500Ml,20,35000,Mobile Money,Ivan,700000
+2026-11-20,ORD-1374,Ntinda Mart,Mbarara,Novida 300Ml,5,21000,Mobile Money,Brian,105000
+2026-11-20,ORD-1375,Mbale Supermarket,Gulu,Sprite 300Ml,25,23000,Credit,Ivan,575000
+2026-11-08,ORD-1376,Nakasero Kiosk,Mbale,Bell Lager 500Ml,40,35000,Mobile Money,Amina,1400000
+2026-11-13,ORD-1377,Seeta Stores,Wakiso,Pepsi 300Ml,15,23000,Mobile Money,Grace,345000
+2026-11-20,ORD-1378,Soroti Mart,Mbarara,Stoney 300Ml,25,24000,Credit,Amina,600000
+2026-11-11,ORD-1379,Kawempe Shop,Kampala,Pepsi 300Ml,10,23000,Cash,Brian,230000
+2026-10-11,ORD-1380,Mbale Supermarket,Kampala,Nile Special 500Ml,5,36000,Credit,Sarah,180000
+2026-10-06,ORD-1381,Lira Wholesalers,Mukono,Mirinda 300Ml,25,22000,Cash,Ivan,550000
+2026-11-08,ORD-1382,Mbarara Depot,Kampala,Fanta Orange 300Ml,20,23000,Credit,Daniel,460000
+2026-10-22,ORD-1383,Masaka Stores,Jinja,Stoney 300Ml,40,24000,Cash,Grace,960000
+2026-11-26,ORD-1384,Mbale Supermarket,Masaka,Fanta Orange 300Ml,5,23000,Mobile Money,Grace,115000
+2026-09-16,ORD-1385,Nansana Traders,Entebbe,Pepsi 300Ml,40,23000,Cash,Brian,920000
+2026-09-24,ORD-1386,Jinja Wholesale,Lira,Rwenzori Water 500Ml,20,12000,Cash,Daniel,240000
+2026-09-15,ORD-1387,Njeru Kiosk,Mbarara,Fanta Orange 300Ml,10,23000,Credit,Grace,230000
+2026-09-23,ORD-1388,Seeta Stores,Wakiso,Coca-Cola 300Ml,15,24000,Credit,Ivan,360000
+2026-11-01,ORD-1389,Jinja Wholesale,Lira,Sprite 300Ml,10,23000,Cash,Daniel,230000
+2026-10-15,ORD-1390,Wandegeya Shop,Wakiso,Nile Special 500Ml,20,36000,Cash,Brian,720000
+2026-10-17,ORD-1391,Ntinda Mart,Mbarara,Bell Lager 500Ml,30,35000,Mobile Money,Ivan,1050000
+2026-09-16,ORD-1392,Ntinda Mart,Mukono,Pepsi 300Ml,25,23000,Mobile Money,Ivan,575000
+2026-09-28,ORD-1393,Soroti Mart,Mbale,Stoney 300Ml,25,24000,Cash,Amina,600000
+2026-10-08,ORD-1394,Bweyogerere Shop,Kampala,Mirinda 300Ml,20,22000,Credit,Sarah,440000
+2026-11-16,ORD-1395,Seeta Stores,Kampala,Bell Lager 500Ml,10,35000,Cash,Ivan,350000
+2026-11-14,ORD-1396,Wandegeya Shop,Gulu,Bell Lager 500Ml,30,35000,Cash,Ivan,1050000
+2026-11-17,ORD-1397,Njeru Kiosk,Lira,Nile Special 500Ml,20,36000,Credit,Amina,720000
+2026-11-14,ORD-1398,Wandegeya Shop,Mbale,Nile Special 500Ml,15,36000,Cash,Daniel,540000
+2026-09-03,ORD-1399,Njeru Kiosk,Masaka,Stoney 300Ml,30,24000,Cash,Grace,720000
+2026-10-26,ORD-1400,Mukono Traders,Jinja,Mirinda 300Ml,5,22000,Cash,Grace,110000
+2026-10-02,ORD-1401,Nakasero Kiosk,Masaka,Fanta Orange 300Ml,10,23000,Credit,Grace,230000
+2026-11-10,ORD-1402,Gulu Corner Shop,Lira,Novida 300Ml,10,21000,Mobile Money,Daniel,210000
+2026-11-23,ORD-1403,Mbarara Depot,Masaka,Mirinda 300Ml,5,22000,Cash,Brian,110000
+2026-09-26,ORD-1404,Entebbe Kiosk,Jinja,Novida 300Ml,10,21000,Cash,Amina,210000
+2026-11-04,ORD-1405,Kampala Mini Mart,Mbarara,Coca-Cola 300Ml,25,24000,Cash,Daniel,600000
+2026-10-10,ORD-1406,Masaka Stores,Mbale,Fanta Orange 300Ml,60,23000,Cash,Daniel,1380000
+2026-11-05,ORD-1407,Entebbe Kiosk,Entebbe,Sprite 300Ml,20,23000,Credit,Amina,460000
+2026-11-23,ORD-1408,Lira Wholesalers,Mukono,Novida 300Ml,5,21000,Credit,Sarah,105000
+2026-11-23,ORD-1409,Lira Wholesalers,Wakiso,Coca-Cola 300Ml,10,24000,Cash,Daniel,240000
+2026-10-21,ORD-1410,Kawempe Shop,Entebbe,Stoney 300Ml,50,24000,Cash,Grace,1200000
+2026-11-02,ORD-1411,Mbale Supermarket,Masaka,Stoney 300Ml,10,24000,Cash,Ivan,240000
+2026-11-17,ORD-1412,Bweyogerere Shop,Mbarara,Coca-Cola 300Ml,10,24000,Credit,Sarah,240000
+2026-09-14,ORD-1413,Mukono Traders,Jinja,Stoney 300Ml,20,24000,Mobile Money,Grace,480000
+2026-09-10,ORD-1414,Mukono Traders,Mbale,Mirinda 300Ml,30,22000,Cash,Brian,660000
+2026-09-04,ORD-1415,Mukono Traders,Gulu,Fanta Orange 300Ml,25,23000,Cash,Daniel,575000
+2026-10-06,ORD-1416,Jinja Wholesale,Entebbe,Sprite 300Ml,20,23000,Cash,Sarah,460000
+2026-10-22,ORD-1417,Mukono Traders,Wakiso,Stoney 300Ml,5,24000,Credit,Sarah,120000
+2026-10-03,ORD-1418,Entebbe Kiosk,Mukono,Novida 300Ml,15,21000,Cash,Grace,315000
+2026-11-16,ORD-1419,Bweyogerere Shop,Masaka,Nile Special 500Ml,50,36000,Credit,Amina,1800000
+2026-11-28,ORD-1420,Kawempe Shop,Mbarara,Coca-Cola 300Ml,20,24000,Cash,Daniel,480000
+2026-11-11,ORD-1421,Nakasero Kiosk,Lira,Fanta Orange 300Ml,10,23000,Mobile Money,Sarah,230000
+2026-10-28,ORD-1422,Masaka Stores,Lira,Novida 300Ml,5,21000,Mobile Money,Ivan,105000
+2026-10-13,ORD-1423,Nakasero Kiosk,Wakiso,Rwenzori Water 500Ml,5,12000,Cash,Amina,60000
+2026-10-09,ORD-1424,Iganga Traders,Wakiso,Stoney 300Ml,5,24000,Mobile Money,Sarah,120000
+2026-09-25,ORD-1425,Entebbe Kiosk,Mbarara,Pepsi 300Ml,5,23000,Mobile Money,Ivan,115000
+2026-10-14,ORD-1426,Nansana Traders,Gulu,Pepsi 300Ml,40,23000,Mobile Money,Ivan,920000
+2026-11-25,ORD-1427,Kira Depot,Jinja,Coca-Cola 300Ml,30,24000,Cash,Grace,720000
+2026-10-19,ORD-1428,Gulu Corner Shop,Gulu,Nile Special 500Ml,5,36000,Cash,Grace,180000
+2026-11-22,ORD-1429,Lira Wholesalers,Jinja,Pepsi 300Ml,10,23000,Cash,Daniel,230000
+2026-10-19,ORD-1430,Mbarara Depot,Masaka,Rwenzori Water 500Ml,5,12000,Credit,Sarah,60000
+2026-11-05,ORD-1431,Bweyogerere Shop,Kampala,Novida 300Ml,15,21000,Credit,Daniel,315000
+2026-10-26,ORD-1432,Seeta Stores,Mukono,Fanta Orange 300Ml,40,23000,Mobile Money,Grace,920000
+2026-11-16,ORD-1433,Soroti Mart,Mukono,Fanta Orange 300Ml,15,23000,Mobile Money,Grace,345000
+2026-10-19,ORD-1434,Lira Wholesalers,Entebbe,Rwenzori Water 500Ml,5,12000,Cash,Grace,60000
+2026-10-26,ORD-1435,Kawempe Shop,Entebbe,Fanta Orange 300Ml,15,23000,Mobile Money,Sarah,345000
+2026-09-10,ORD-1436,Entebbe Kiosk,Mukono,Rwenzori Water 500Ml,15,12000,Cash,Daniel,180000
+2026-11-27,ORD-1437,Kawempe Shop,Masaka,Sprite 300Ml,25,23000,Mobile Money,Sarah,575000
+2026-10-19,ORD-1438,Soroti Mart,Mbarara,Mirinda 300Ml,15,22000,Mobile Money,Daniel,330000
+2026-11-07,ORD-1439,Lira Wholesalers,Gulu,Stoney 300Ml,15,24000,Credit,Brian,360000
+2026-11-19,ORD-1440,Soroti Mart,Mukono,Coca-Cola 300Ml,15,24000,Cash,Sarah,360000
+2026-11-19,ORD-1441,Entebbe Kiosk,Mbarara,Rwenzori Water 500Ml,15,12000,Mobile Money,Amina,180000
+2026-11-09,ORD-1442,Kampala Mini Mart,Mbale,Stoney 300Ml,15,24000,Cash,Ivan,360000
+2026-11-04,ORD-1443,Masaka Stores,Gulu,Coca-Cola 300Ml,20,24000,Cash,Ivan,480000
+2026-09-04,ORD-1444,Bweyogerere Shop,Entebbe,Pepsi 300Ml,15,23000,Credit,Grace,345000
+2026-10-07,ORD-1445,Kawempe Shop,Entebbe,Stoney 300Ml,15,24000,Credit,Grace,360000
+2026-11-21,ORD-1446,Kawempe Shop,Lira,Nile Special 500Ml,20,36000,Cash,Sarah,720000
+2026-10-18,ORD-1447,Gulu Corner Shop,Lira,Mirinda 300Ml,5,22000,Credit,Ivan,110000
+2026-09-01,ORD-1448,Gulu Corner Shop,Jinja,Mirinda 300Ml,15,22000,Credit,Grace,330000
+2026-11-26,ORD-1449,Nakasero Kiosk,Lira,Coca-Cola 300Ml,30,24000,Mobile Money,Sarah,720000
+2026-09-06,ORD-1450,Gulu Corner Shop,Entebbe,Stoney 300Ml,25,24000,Mobile Money,Grace,600000
+2026-09-17,ORD-1451,Entebbe Kiosk,Gulu,Novida 300Ml,5,21000,Mobile Money,Brian,105000
+2026-09-27,ORD-1452,Iganga Traders,Mukono,Fanta Orange 300Ml,10,23000,Credit,Brian,230000
+2026-09-04,ORD-1453,Nansana Traders,Masaka,Fanta Orange 300Ml,5,23000,Credit,Amina,115000
+2026-11-07,ORD-1454,Lira Wholesalers,Gulu,Rwenzori Water 500Ml,30,12000,Mobile Money,Amina,360000
+2026-09-12,ORD-1455,Lira Wholesalers,Lira,Novida 300Ml,5,21000,Mobile Money,Ivan,105000
+2026-11-18,ORD-1456,Masaka Stores,Entebbe,Pepsi 300Ml,20,23000,Cash,Grace,460000
+2026-10-04,ORD-1457,Gulu Corner Shop,Mukono,Novida 300Ml,5,21000,Cash,Ivan,105000
+2026-09-20,ORD-1458,Kawempe Shop,Wakiso,Rwenzori Water 500Ml,20,12000,Cash,Brian,240000
+2026-10-23,ORD-1459,Masaka Stores,Mbarara,Fanta Orange 300Ml,60,23000,Mobile Money,Daniel,1380000
+2026-11-23,ORD-1460,Kampala Mini Mart,Wakiso,Bell Lager 500Ml,25,35000,Credit,Daniel,875000
+2026-09-17,ORD-1461,Kira Depot,Wakiso,Mirinda 300Ml,25,22000,Mobile Money,Daniel,550000
+2026-10-14,ORD-1462,Masaka Stores,Mbale,Bell Lager 500Ml,10,35000,Cash,Daniel,350000
+2026-11-11,ORD-1463,Ntinda Mart,Wakiso,Nile Special 500Ml,20,36000,Cash,Daniel,720000
+2026-11-19,ORD-1464,Mbale Supermarket,Jinja,Stoney 300Ml,15,24000,Mobile Money,Ivan,360000
+2026-10-20,ORD-1465,Masaka Stores,Kampala,Mirinda 300Ml,40,22000,Mobile Money,Amina,880000
+2026-09-06,ORD-1466,Seeta Stores,Mbale,Pepsi 300Ml,50,23000,Cash,Ivan,1150000
+2026-09-01,ORD-1467,Nakasero Kiosk,Kampala,Sprite 300Ml,10,23000,Mobile Money,Daniel,230000
+2026-10-22,ORD-1468,Njeru Kiosk,Lira,Fanta Orange 300Ml,10,23000,Cash,Ivan,230000
+2026-10-21,ORD-1469,Soroti Mart,Entebbe,Stoney 300Ml,5,24000,Mobile Money,Grace,120000
+2026-10-15,ORD-1470,Bweyogerere Shop,Entebbe,Sprite 300Ml,20,23000,Cash,Grace,460000
+2026-11-05,ORD-1471,Masaka Stores,Wakiso,Sprite 300Ml,30,23000,Credit,Sarah,690000
+2026-09-21,ORD-1472,Entebbe Kiosk,Lira,Fanta Orange 300Ml,40,23000,Credit,Amina,920000
+2026-11-02,ORD-1473,Nansana Traders,Mbale,Rwenzori Water 500Ml,15,12000,Cash,Ivan,180000
+2026-11-25,ORD-1474,Gulu Corner Shop,Mbale,Pepsi 300Ml,10,23000,Mobile Money,Sarah,230000
+2026-10-03,ORD-1475,Iganga Traders,Jinja,Pepsi 300Ml,10,23000,Mobile Money,Sarah,230000
+2026-11-24,ORD-1476,Iganga Traders,Entebbe,Novida 300Ml,15,21000,Credit,Sarah,315000
+2026-10-25,ORD-1477,Seeta Stores,Masaka,Rwenzori Water 500Ml,5,12000,Cash,Ivan,60000
+2026-11-10,ORD-1478,Seeta Stores,Gulu,Pepsi 300Ml,10,23000,Mobile Money,Daniel,230000
+2026-10-19,ORD-1479,Gulu Corner Shop,Gulu,Pepsi 300Ml,5,23000,Mobile Money,Daniel,115000
+2026-11-22,ORD-1480,Wandegeya Shop,Kampala,Nile Special 500Ml,5,36000,Credit,Sarah,180000
+2026-09-07,ORD-1481,Entebbe Kiosk,Gulu,Coca-Cola 300Ml,15,24000,Mobile Money,Brian,360000
+2026-10-05,ORD-1482,Soroti Mart,Kampala,Novida 300Ml,10,21000,Credit,Daniel,210000
+2026-11-16,ORD-1483,Bweyogerere Shop,Jinja,Coca-Cola 300Ml,10,24000,Cash,Daniel,240000
+2026-11-04,ORD-1484,Mbale Supermarket,Mukono,Nile Special 500Ml,10,36000,Cash,Sarah,360000
+2026-11-13,ORD-1485,Mbarara Depot,Entebbe,Coca-Cola 300Ml,5,24000,Cash,Daniel,120000
+2026-09-17,ORD-1486,Wandegeya Shop,Masaka,Mirinda 300Ml,20,22000,Credit,Brian,440000
+2026-10-17,ORD-1487,Mbarara Depot,Mbale,Coca-Cola 300Ml,10,24000,Cash,Amina,240000
+2026-10-20,ORD-1488,Lira Wholesalers,Masaka,Fanta Orange 300Ml,5,23000,Credit,Sarah,115000
+2026-11-23,ORD-1489,Mukono Traders,Kampala,Rwenzori Water 500Ml,25,12000,Mobile Money,Brian,300000
+2026-09-27,ORD-1490,Nakasero Kiosk,Entebbe,Coca-Cola 300Ml,25,24000,Cash,Brian,600000
+2026-09-17,ORD-1491,Bweyogerere Shop,Kampala,Bell Lager 500Ml,30,35000,Mobile Money,Sarah,1050000
+2026-09-26,ORD-1492,Mbarara Depot,Mukono,Pepsi 300Ml,15,23000,Cash,Amina,345000
+2026-11-17,ORD-1493,Entebbe Kiosk,Mbarara,Sprite 300Ml,30,23000,Cash,Daniel,690000
+2026-09-20,ORD-1494,Bweyogerere Shop,Masaka,Bell Lager 500Ml,5,35000,Cash,Sarah,175000
+2026-10-23,ORD-1495,Entebbe Kiosk,Gulu,Fanta Orange 300Ml,15,23000,Cash,Sarah,345000
+2026-09-23,ORD-1496,Iganga Traders,Mbale,Stoney 300Ml,10,24000,Cash,Brian,240000
+2026-11-01,ORD-1497,Kira Depot,Gulu,Sprite 300Ml,30,23000,Cash,Ivan,690000
+2026-10-26,ORD-1498,Gulu Corner Shop,Kampala,Coca-Cola 300Ml,30,24000,Mobile Money,Brian,720000
+2026-10-04,ORD-1499,Mbarara Depot,Wakiso,Nile Special 500Ml,20,36000,Mobile Money,Amina,720000
+2026-10-22,ORD-1500,Ntinda Mart,Mukono,Mirinda 300Ml,15,22000,Credit,Grace,330000
+2026-11-01,ORD-1501,Kira Depot,Entebbe,Sprite 300Ml,10,23000,Credit,Sarah,230000
+2026-10-03,ORD-1502,Njeru Kiosk,Wakiso,Fanta Orange 300Ml,10,23000,Credit,Amina,230000
+2026-10-14,ORD-1503,Seeta Stores,Mbale,Sprite 300Ml,20,23000,Cash,Daniel,460000
+2026-09-10,ORD-1504,Seeta Stores,Masaka,Fanta Orange 300Ml,20,23000,Cash,Daniel,460000
+2026-11-02,ORD-1505,Kampala Mini Mart,Entebbe,Sprite 300Ml,15,23000,Credit,Amina,345000
+2026-10-11,ORD-1506,Jinja Wholesale,Masaka,Mirinda 300Ml,15,22000,Credit,Amina,330000
+2026-09-24,ORD-1507,Lira Wholesalers,Kampala,Novida 300Ml,10,21000,Cash,Brian,210000
+2026-11-24,ORD-1508,Seeta Stores,Wakiso,Stoney 300Ml,20,24000,Cash,Amina,480000
+2026-09-04,ORD-1509,Bweyogerere Shop,Masaka,Pepsi 300Ml,15,23000,Mobile Money,Grace,345000
+2026-09-19,ORD-1510,Wandegeya Shop,Entebbe,Stoney 300Ml,40,24000,Cash,Brian,960000
+2026-10-12,ORD-1511,Wandegeya Shop,Masaka,Coca-Cola 300Ml,15,24000,Credit,Grace,360000
+2026-11-07,ORD-1512,Kira Depot,Gulu,Sprite 300Ml,30,23000,Cash,Ivan,690000
+2026-10-06,ORD-1513,Kampala Mini Mart,Entebbe,Sprite 300Ml,10,23000,Mobile Money,Ivan,230000
+2026-10-03,ORD-1514,Kawempe Shop,Lira,Sprite 300Ml,20,23000,Credit,Amina,460000
+2026-11-24,ORD-1515,Masaka Stores,Mbarara,Pepsi 300Ml,20,23000,Cash,Ivan,460000
+2026-11-16,ORD-1516,Nansana Traders,Mukono,Pepsi 300Ml,10,23000,Mobile Money,Brian,230000
+2026-11-14,ORD-1517,Iganga Traders,Jinja,Rwenzori Water 500Ml,15,12000,Cash,Daniel,180000
+2026-10-27,ORD-1518,Jinja Wholesale,Mbale,Mirinda 300Ml,5,22000,Mobile Money,Ivan,110000
+2026-09-03,ORD-1519,Entebbe Kiosk,Mbarara,Rwenzori Water 500Ml,10,12000,Mobile Money,Daniel,120000
+2026-09-23,ORD-1520,Seeta Stores,Mbale,Stoney 300Ml,50,24000,Mobile Money,Daniel,1200000
+2026-10-07,ORD-1521,Jinja Wholesale,Wakiso,Sprite 300Ml,10,23000,Cash,Grace,230000
+2026-11-02,ORD-1522,Nakasero Kiosk,Mukono,Rwenzori Water 500Ml,10,12000,Mobile Money,Daniel,120000
+2026-09-04,ORD-1523,Kira Depot,Masaka,Stoney 300Ml,30,24000,Cash,Ivan,720000
+2026-11-12,ORD-1524,Mbarara Depot,Jinja,Pepsi 300Ml,5,23000,Credit,Ivan,115000
+2026-10-12,ORD-1525,Iganga Traders,Lira,Stoney 300Ml,40,24000,Cash,Ivan,960000
+2026-10-21,ORD-1526,Soroti Mart,Masaka,Novida 300Ml,10,21000,Credit,Brian,210000
+2026-09-14,ORD-1527,Soroti Mart,Lira,Novida 300Ml,25,21000,Cash,Ivan,525000
+2026-11-07,ORD-1528,Wandegeya Shop,Wakiso,Bell Lager 500Ml,50,35000,Credit,Ivan,1750000
+2026-10-14,ORD-1529,Mukono Traders,Mbarara,Bell Lager 500Ml,20,35000,Mobile Money,Ivan,700000
+2026-11-04,ORD-1530,Kira Depot,Mbarara,Stoney 300Ml,20,24000,Cash,Brian,480000
+2026-09-08,ORD-1531,Wandegeya Shop,Mbarara,Pepsi 300Ml,40,23000,Credit,Daniel,920000
+2026-09-12,ORD-1532,Jinja Wholesale,Wakiso,Pepsi 300Ml,5,23000,Cash,Brian,115000
+2026-10-16,ORD-1533,Entebbe Kiosk,Entebbe,Nile Special 500Ml,20,36000,Mobile Money,Amina,720000
+2026-09-18,ORD-1534,Kira Depot,Mbale,Stoney 300Ml,15,24000,Cash,Sarah,360000
+2026-10-11,ORD-1535,Gulu Corner Shop,Mbale,Stoney 300Ml,50,24000,Cash,Daniel,1200000
+2026-09-04,ORD-1536,Kira Depot,Mbarara,Bell Lager 500Ml,20,35000,Cash,Amina,700000
+2026-10-22,ORD-1537,Gulu Corner Shop,Masaka,Sprite 300Ml,15,23000,Credit,Brian,345000
+2026-10-10,ORD-1538,Iganga Traders,Kampala,Rwenzori Water 500Ml,10,12000,Cash,Amina,120000
+2026-09-15,ORD-1539,Njeru Kiosk,Gulu,Mirinda 300Ml,15,22000,Cash,Grace,330000
+2026-11-12,ORD-1540,Nakasero Kiosk,Mukono,Pepsi 300Ml,30,23000,Mobile Money,Grace,690000
+2026-10-13,ORD-1541,Kampala Mini Mart,Lira,Pepsi 300Ml,25,23000,Cash,Brian,575000
+2026-09-27,ORD-1542,Mukono Traders,Lira,Bell Lager 500Ml,20,35000,Mobile Money,Amina,700000
+2026-10-23,ORD-1543,Mbale Supermarket,Masaka,Pepsi 300Ml,50,23000,Cash,Daniel,1150000
+2026-10-24,ORD-1544,Kawempe Shop,Entebbe,Coca-Cola 300Ml,25,24000,Mobile Money,Daniel,600000
+2026-11-22,ORD-1545,Mukono Traders,Mbale,Pepsi 300Ml,30,23000,Credit,Brian,690000
+2026-11-21,ORD-1546,Iganga Traders,Mbarara,Sprite 300Ml,5,23000,Cash,Brian,115000
+2026-09-04,ORD-1547,Mukono Traders,Mukono,Sprite 300Ml,25,23000,Cash,Brian,575000
+2026-10-10,ORD-1548,Iganga Traders,Mbale,Stoney 300Ml,10,24000,Mobile Money,Amina,240000
+2026-11-07,ORD-1549,Soroti Mart,Kampala,Mirinda 300Ml,25,22000,Mobile Money,Sarah,550000
+2026-10-19,ORD-1550,Kawempe Shop,Masaka,Sprite 300Ml,20,23000,Cash,Sarah,460000
+2026-11-07,ORD-1551,Jinja Wholesale,Masaka,Stoney 300Ml,15,24000,Cash,Brian,360000
+2026-10-25,ORD-1552,Mbale Supermarket,Kampala,Fanta Orange 300Ml,15,23000,Cash,Ivan,345000
+2026-10-23,ORD-1553,Iganga Traders,Wakiso,Sprite 300Ml,10,23000,Cash,Amina,230000
+2026-11-17,ORD-1554,Soroti Mart,Masaka,Pepsi 300Ml,50,23000,Mobile Money,Daniel,1150000
+2026-09-04,ORD-1555,Gulu Corner Shop,Mbale,Fanta Orange 300Ml,25,23000,Cash,Ivan,575000
+2026-09-25,ORD-1556,Nansana Traders,Jinja,Mirinda 300Ml,5,22000,Cash,Brian,110000
+2026-11-12,ORD-1557,Masaka Stores,Masaka,Pepsi 300Ml,15,23000,Mobile Money,Grace,345000
+2026-11-22,ORD-1558,Bweyogerere Shop,Jinja,Fanta Orange 300Ml,10,23000,Cash,Sarah,230000
+2026-09-22,ORD-1559,Mbale Supermarket,Wakiso,Pepsi 300Ml,30,23000,Mobile Money,Sarah,690000
+2026-10-04,ORD-1560,Wandegeya Shop,Entebbe,Pepsi 300Ml,5,23000,Mobile Money,Sarah,115000
+2026-10-04,ORD-1561,Kira Depot,Entebbe,Nile Special 500Ml,50,36000,Mobile Money,Sarah,1800000
+2026-09-15,ORD-1562,Njeru Kiosk,Mbale,Bell Lager 500Ml,5,35000,Cash,Grace,175000
+2026-11-18,ORD-1563,Iganga Traders,Lira,Pepsi 300Ml,15,23000,Mobile Money,Brian,345000
+2026-09-06,ORD-1564,Njeru Kiosk,Wakiso,Stoney 300Ml,10,24000,Cash,Daniel,240000
+2026-09-10,ORD-1565,Gulu Corner Shop,Kampala,Fanta Orange 300Ml,5,23000,Mobile Money,Grace,115000
+2026-09-05,ORD-1566,Wandegeya Shop,Mukono,Stoney 300Ml,5,24000,Credit,Amina,120000
+2026-09-16,ORD-1567,Nansana Traders,Masaka,Rwenzori Water 500Ml,15,12000,Cash,Sarah,180000
+2026-11-08,ORD-1568,Lira Wholesalers,Entebbe,Coca-Cola 300Ml,5,24000,Credit,Sarah,120000
+2026-09-23,ORD-1569,Ntinda Mart,Lira,Fanta Orange 300Ml,10,23000,Cash,Ivan,230000
+2026-10-13,ORD-1570,Wandegeya Shop,Entebbe,Bell Lager 500Ml,15,35000,Cash,Brian,525000
+2026-10-07,ORD-1571,Ntinda Mart,Lira,Mirinda 300Ml,20,22000,Mobile Money,Brian,440000
+2026-11-20,ORD-1572,Mbarara Depot,Entebbe,Novida 300Ml,5,21000,Mobile Money,Daniel,105000
+2026-10-06,ORD-1573,Jinja Wholesale,Jinja,Pepsi 300Ml,40,23000,Mobile Money,Amina,920000
+2026-10-15,ORD-1574,Entebbe Kiosk,Gulu,Mirinda 300Ml,5,22000,Cash,Daniel,110000
+2026-11-18,ORD-1575,Ntinda Mart,Gulu,Nile Special 500Ml,10,36000,Mobile Money,Daniel,360000
+2026-11-28,ORD-1576,Gulu Corner Shop,Jinja,Mirinda 300Ml,5,22000,Cash,Ivan,110000
+2026-09-05,ORD-1577,Masaka Stores,Mbarara,Nile Special 500Ml,30,36000,Credit,Sarah,1080000
+2026-10-19,ORD-1578,Mbarara Depot,Mukono,Nile Special 500Ml,60,36000,Mobile Money,Daniel,2160000
+2026-09-07,ORD-1579,Wandegeya Shop,Jinja,Rwenzori Water 500Ml,60,12000,Mobile Money,Grace,720000
+2026-11-25,ORD-1580,Entebbe Kiosk,Mukono,Rwenzori Water 500Ml,20,12000,Cash,Brian,240000
+2026-10-06,ORD-1581,Seeta Stores,Jinja,Stoney 300Ml,10,24000,Credit,Ivan,240000
+2026-10-21,ORD-1582,Kampala Mini Mart,Lira,Stoney 300Ml,25,24000,Cash,Daniel,600000
+2026-11-13,ORD-1583,Mbarara Depot,Mbarara,Bell Lager 500Ml,60,35000,Credit,Daniel,2100000
+2026-10-01,ORD-1584,Soroti Mart,Gulu,Mirinda 300Ml,20,22000,Mobile Money,Sarah,440000
+2026-10-25,ORD-1585,Ntinda Mart,Lira,Novida 300Ml,5,21000,Cash,Sarah,105000
+2026-11-09,ORD-1586,Kampala Mini Mart,Gulu,Bell Lager 500Ml,5,35000,Mobile Money,Amina,175000
+2026-10-24,ORD-1587,Jinja Wholesale,Kampala,Stoney 300Ml,15,24000,Credit,Brian,360000
+2026-10-27,ORD-1588,Entebbe Kiosk,Entebbe,Stoney 300Ml,5,24000,Cash,Sarah,120000
+2026-10-06,ORD-1589,Jinja Wholesale,Wakiso,Stoney 300Ml,20,24000,Mobile Money,Grace,480000
+2026-10-17,ORD-1590,Kawempe Shop,Entebbe,Coca-Cola 300Ml,5,24000,Cash,Ivan,120000
+2026-09-10,ORD-1591,Bweyogerere Shop,Jinja,Fanta Orange 300Ml,60,23000,Cash,Amina,1380000
+2026-10-01,ORD-1592,Gulu Corner Shop,Mbarara,Stoney 300Ml,10,24000,Credit,Brian,240000
+2026-10-27,ORD-1593,Nakasero Kiosk,Mbale,Nile Special 500Ml,40,36000,Credit,Grace,1440000
+2026-10-21,ORD-1594,Mukono Traders,Kampala,Sprite 300Ml,10,23000,Cash,Amina,230000
+2026-10-19,ORD-1595,Mukono Traders,Mukono,Coca-Cola 300Ml,5,24000,Cash,Grace,120000
+2026-09-18,ORD-1596,Gulu Corner Shop,Wakiso,Pepsi 300Ml,5,23000,Cash,Ivan,115000
+2026-09-21,ORD-1597,Soroti Mart,Mukono,Coca-Cola 300Ml,40,24000,Cash,Sarah,960000
+2026-11-03,ORD-1598,Jinja Wholesale,Mukono,Stoney 300Ml,25,24000,Credit,Grace,600000
+2026-10-07,ORD-1599,Seeta Stores,Mbarara,Nile Special 500Ml,5,36000,Credit,Brian,180000
+2026-11-01,ORD-1600,Bweyogerere Shop,Entebbe,Sprite 300Ml,5,23000,Cash,Brian,115000
+2026-09-04,ORD-1601,Iganga Traders,Kampala,Pepsi 300Ml,15,23000,Credit,Brian,345000
+2026-09-13,ORD-1602,Mukono Traders,Jinja,Stoney 300Ml,40,24000,Cash,Amina,960000
+2026-11-05,ORD-1603,Kampala Mini Mart,Mbarara,Bell Lager 500Ml,15,35000,Cash,Sarah,525000
+2026-09-03,ORD-1604,Iganga Traders,Entebbe,Stoney 300Ml,15,24000,Cash,Grace,360000
+2026-09-23,ORD-1605,Nakasero Kiosk,Gulu,Novida 300Ml,5,21000,Cash,Ivan,105000
+2026-11-26,ORD-1606,Gulu Corner Shop,Masaka,Stoney 300Ml,25,24000,Cash,Sarah,600000
+2026-10-13,ORD-1607,Entebbe Kiosk,Masaka,Fanta Orange 300Ml,15,23000,Credit,Grace,345000
+2026-10-07,ORD-1608,Njeru Kiosk,Mbarara,Pepsi 300Ml,15,23000,Cash,Ivan,345000
+2026-10-08,ORD-1609,Lira Wholesalers,Entebbe,Pepsi 300Ml,10,23000,Mobile Money,Daniel,230000
+2026-09-08,ORD-1610,Masaka Stores,Mukono,Stoney 300Ml,15,24000,Cash,Ivan,360000
+2026-11-15,ORD-1611,Jinja Wholesale,Masaka,Nile Special 500Ml,15,36000,Cash,Ivan,540000
+2026-09-11,ORD-1612,Gulu Corner Shop,Wakiso,Nile Special 500Ml,5,36000,Mobile Money,Amina,180000
+2026-09-02,ORD-1613,Mbale Supermarket,Wakiso,Coca-Cola 300Ml,30,24000,Mobile Money,Amina,720000
+2026-10-26,ORD-1614,Iganga Traders,Gulu,Rwenzori Water 500Ml,30,12000,Cash,Brian,360000
+2026-11-21,ORD-1615,Ntinda Mart,Mbale,Novida 300Ml,10,21000,Credit,Brian,210000
+2026-10-06,ORD-1616,Iganga Traders,Masaka,Fanta Orange 300Ml,5,23000,Cash,Amina,115000
+2026-09-05,ORD-1617,Njeru Kiosk,Jinja,Fanta Orange 300Ml,10,23000,Cash,Amina,230000
+2026-10-13,ORD-1618,Kira Depot,Jinja,Bell Lager 500Ml,15,35000,Cash,Grace,525000
+2026-09-09,ORD-1619,Iganga Traders,Mukono,Stoney 300Ml,5,24000,Cash,Ivan,120000
+2026-09-14,ORD-1620,Kampala Mini Mart,Mbarara,Novida 300Ml,5,21000,Cash,Brian,105000
+2026-09-23,ORD-1621,Kawempe Shop,Kampala,Sprite 300Ml,5,23000,Credit,Brian,115000
+2026-09-22,ORD-1622,Nakasero Kiosk,Entebbe,Nile Special 500Ml,30,36000,Mobile Money,Amina,1080000
+2026-09-14,ORD-1623,Nakasero Kiosk,Mbale,Mirinda 300Ml,60,22000,Mobile Money,Ivan,1320000
+2026-10-20,ORD-1624,Mbarara Depot,Gulu,Mirinda 300Ml,15,22000,Cash,Daniel,330000
+2026-10-19,ORD-1625,Nakasero Kiosk,Entebbe,Mirinda 300Ml,30,22000,Mobile Money,Ivan,660000
+2026-09-22,ORD-1626,Mbale Supermarket,Jinja,Fanta Orange 300Ml,20,23000,Mobile Money,Grace,460000
+2026-10-18,ORD-1627,Kira Depot,Lira,Sprite 300Ml,15,23000,Credit,Amina,345000
+2026-09-23,ORD-1628,Kira Depot,Wakiso,Pepsi 300Ml,20,23000,Mobile Money,Brian,460000
+2026-09-07,ORD-1629,Nansana Traders,Mbale,Sprite 300Ml,20,23000,Mobile Money,Amina,460000
+2026-11-17,ORD-1630,Gulu Corner Shop,Kampala,Nile Special 500Ml,15,36000,Cash,Brian,540000
+2026-10-14,ORD-1631,Iganga Traders,Wakiso,Coca-Cola 300Ml,30,24000,Cash,Daniel,720000
+2026-10-02,ORD-1632,Seeta Stores,Lira,Sprite 300Ml,20,23000,Cash,Daniel,460000
+2026-10-08,ORD-1633,Mbarara Depot,Wakiso,Fanta Orange 300Ml,15,23000,Mobile Money,Grace,345000
+2026-11-09,ORD-1634,Jinja Wholesale,Mukono,Mirinda 300Ml,5,22000,Cash,Brian,110000
+2026-10-13,ORD-1635,Entebbe Kiosk,Lira,Stoney 300Ml,30,24000,Cash,Sarah,720000
+2026-10-26,ORD-1636,Nansana Traders,Gulu,Bell Lager 500Ml,50,35000,Cash,Brian,1750000
+2026-10-03,ORD-1637,Lira Wholesalers,Lira,Bell Lager 500Ml,10,35000,Credit,Amina,350000
+2026-11-04,ORD-1638,Kawempe Shop,Mbarara,Nile Special 500Ml,5,36000,Cash,Grace,180000
+2026-10-18,ORD-1639,Mbale Supermarket,Lira,Rwenzori Water 500Ml,20,12000,Credit,Ivan,240000
+2026-11-18,ORD-1640,Gulu Corner Shop,Entebbe,Rwenzori Water 500Ml,15,12000,Cash,Grace,180000
+2026-11-25,ORD-1641,Njeru Kiosk,Mukono,Mirinda 300Ml,25,22000,Mobile Money,Ivan,550000
+2026-09-14,ORD-1642,Mbale Supermarket,Mukono,Bell Lager 500Ml,15,35000,Mobile Money,Amina,525000
+2026-11-02,ORD-1643,Bweyogerere Shop,Mukono,Rwenzori Water 500Ml,15,12000,Mobile Money,Amina,180000
+2026-10-28,ORD-1644,Jinja Wholesale,Gulu,Coca-Cola 300Ml,5,24000,Cash,Sarah,120000
+2026-11-15,ORD-1645,Mbale Supermarket,Kampala,Rwenzori Water 500Ml,10,12000,Mobile Money,Ivan,120000
+2026-11-22,ORD-1646,Mbale Supermarket,Lira,Stoney 300Ml,5,24000,Mobile Money,Ivan,120000
+2026-11-04,ORD-1647,Jinja Wholesale,Kampala,Sprite 300Ml,25,23000,Mobile Money,Grace,575000
+2026-11-07,ORD-1648,Mbarara Depot,Jinja,Mirinda 300Ml,5,22000,Credit,Daniel,110000
+2026-10-15,ORD-1649,Gulu Corner Shop,Mukono,Stoney 300Ml,60,24000,Mobile Money,Sarah,1440000
+2026-09-19,ORD-1650,Soroti Mart,Mukono,Stoney 300Ml,15,24000,Cash,Amina,360000
+2026-10-23,ORD-1651,Bweyogerere Shop,Jinja,Bell Lager 500Ml,5,35000,Credit,Brian,175000
+2026-10-22,ORD-1652,Lira Wholesalers,Wakiso,Fanta Orange 300Ml,10,23000,Cash,Grace,230000
+2026-10-02,ORD-1653,Kampala Mini Mart,Kampala,Novida 300Ml,20,21000,Credit,Grace,420000
+2026-10-13,ORD-1654,Jinja Wholesale,Kampala,Fanta Orange 300Ml,15,23000,Cash,Amina,345000
+2026-09-09,ORD-1655,Wandegeya Shop,Wakiso,Bell Lager 500Ml,25,35000,Cash,Sarah,875000
+2026-11-14,ORD-1656,Mbale Supermarket,Masaka,Rwenzori Water 500Ml,25,12000,Cash,Daniel,300000
+2026-09-02,ORD-1657,Seeta Stores,Jinja,Coca-Cola 300Ml,40,24000,Mobile Money,Ivan,960000
+2026-09-05,ORD-1658,Nansana Traders,Mukono,Stoney 300Ml,25,24000,Cash,Amina,600000
+2026-11-03,ORD-1659,Nansana Traders,Kampala,Stoney 300Ml,5,24000,Mobile Money,Amina,120000
+2026-09-04,ORD-1660,Kira Depot,Jinja,Bell Lager 500Ml,5,35000,Credit,Ivan,175000
+2026-11-01,ORD-1661,Entebbe Kiosk,Mbale,Stoney 300Ml,25,24000,Cash,Brian,600000
+2026-10-09,ORD-1662,Nakasero Kiosk,Mbale,Pepsi 300Ml,50,23000,Mobile Money,Ivan,1150000
+2026-09-28,ORD-1663,Kira Depot,Jinja,Bell Lager 500Ml,15,35000,Mobile Money,Amina,525000
+2026-09-21,ORD-1664,Wandegeya Shop,Gulu,Mirinda 300Ml,50,22000,Credit,Sarah,1100000
+2026-10-13,ORD-1665,Kampala Mini Mart,Wakiso,Nile Special 500Ml,10,36000,Mobile Money,Brian,360000
+2026-10-14,ORD-1666,Njeru Kiosk,Lira,Bell Lager 500Ml,15,35000,Credit,Amina,525000
+2026-11-24,ORD-1667,Kawempe Shop,Gulu,Bell Lager 500Ml,5,35000,Cash,Amina,175000
+2026-09-07,ORD-1668,Kawempe Shop,Entebbe,Stoney 300Ml,40,24000,Mobile Money,Daniel,960000
+2026-10-24,ORD-1669,Soroti Mart,Mbarara,Rwenzori Water 500Ml,5,12000,Mobile Money,Daniel,60000
+2026-09-25,ORD-1670,Kira Depot,Jinja,Mirinda 300Ml,25,22000,Mobile Money,Sarah,550000
+2026-09-27,ORD-1671,Kampala Mini Mart,Mbale,Sprite 300Ml,5,23000,Cash,Sarah,115000
+2026-10-18,ORD-1672,Wandegeya Shop,Gulu,Nile Special 500Ml,5,36000,Cash,Grace,180000
+2026-10-12,ORD-1673,Seeta Stores,Mukono,Coca-Cola 300Ml,50,24000,Mobile Money,Brian,1200000
+2026-10-06,ORD-1674,Kawempe Shop,Wakiso,Novida 300Ml,25,21000,Cash,Daniel,525000
+2026-10-21,ORD-1675,Lira Wholesalers,Gulu,Fanta Orange 300Ml,15,23000,Cash,Amina,345000
+2026-09-13,ORD-1676,Gulu Corner Shop,Mbale,Stoney 300Ml,25,24000,Cash,Amina,600000
+2026-11-07,ORD-1677,Mukono Traders,Masaka,Coca-Cola 300Ml,60,24000,Mobile Money,Ivan,1440000
+2026-11-10,ORD-1678,Ntinda Mart,Kampala,Mirinda 300Ml,5,22000,Mobile Money,Amina,110000
+2026-09-07,ORD-1679,Kawempe Shop,Wakiso,Sprite 300Ml,10,23000,Mobile Money,Sarah,230000
+2026-10-05,ORD-1680,Iganga Traders,Masaka,Pepsi 300Ml,10,23000,Mobile Money,Ivan,230000
+2026-09-02,ORD-1681,Gulu Corner Shop,Gulu,Fanta Orange 300Ml,20,23000,Credit,Amina,460000
+2026-10-19,ORD-1682,Wandegeya Shop,Kampala,Rwenzori Water 500Ml,5,12000,Mobile Money,Sarah,60000
+2026-09-17,ORD-1683,Nakasero Kiosk,Jinja,Nile Special 500Ml,5,36000,Mobile Money,Ivan,180000
+2026-09-06,ORD-1684,Soroti Mart,Gulu,Sprite 300Ml,5,23000,Mobile Money,Grace,115000
+2026-10-14,ORD-1685,Bweyogerere Shop,Masaka,Bell Lager 500Ml,10,35000,Credit,Brian,350000
+2026-11-14,ORD-1686,Nansana Traders,Kampala,Coca-Cola 300Ml,15,24000,Cash,Daniel,360000
+2026-11-03,ORD-1687,Nakasero Kiosk,Mbarara,Coca-Cola 300Ml,15,24000,Cash,Daniel,360000
+2026-11-04,ORD-1688,Mbarara Depot,Mbale,Bell Lager 500Ml,25,35000,Mobile Money,Brian,875000
+2026-11-24,ORD-1689,Mbarara Depot,Lira,Novida 300Ml,15,21000,Mobile Money,Brian,315000
+2026-11-14,ORD-1690,Lira Wholesalers,Gulu,Sprite 300Ml,10,23000,Credit,Amina,230000
+2026-11-09,ORD-1691,Nakasero Kiosk,Entebbe,Stoney 300Ml,5,24000,Mobile Money,Daniel,120000
+2026-10-06,ORD-1692,Njeru Kiosk,Jinja,Fanta Orange 300Ml,5,23000,Cash,Brian,115000
+2026-10-09,ORD-1693,Entebbe Kiosk,Jinja,Bell Lager 500Ml,15,35000,Mobile Money,Amina,525000
+2026-10-01,ORD-1694,Kawempe Shop,Jinja,Fanta Orange 300Ml,10,23000,Mobile Money,Brian,230000
+2026-11-01,ORD-1695,Kira Depot,Mbarara,Bell Lager 500Ml,30,35000,Mobile Money,Sarah,1050000
+2026-10-16,ORD-1696,Seeta Stores,Kampala,Rwenzori Water 500Ml,20,12000,Cash,Brian,240000
+2026-10-11,ORD-1697,Entebbe Kiosk,Lira,Fanta Orange 300Ml,5,23000,Mobile Money,Daniel,115000
+2026-10-26,ORD-1698,Nakasero Kiosk,Masaka,Stoney 300Ml,10,24000,Credit,Amina,240000
+2026-11-21,ORD-1699,Njeru Kiosk,Masaka,Fanta Orange 300Ml,20,23000,Credit,Daniel,460000
+2026-09-06,ORD-1700,Gulu Corner Shop,Mbale,Fanta Orange 300Ml,25,23000,Credit,Ivan,575000
+2026-09-26,ORD-1701,Lira Wholesalers,Kampala,Rwenzori Water 500Ml,10,12000,Credit,Grace,120000
+2026-11-13,ORD-1702,Wandegeya Shop,Masaka,Novida 300Ml,10,21000,Credit,Ivan,210000
+2026-11-10,ORD-1703,Masaka Stores,Mukono,Mirinda 300Ml,15,22000,Mobile Money,Grace,330000
+2026-10-09,ORD-1704,Mbarara Depot,Entebbe,Rwenzori Water 500Ml,20,12000,Cash,Brian,240000
+2026-11-26,ORD-1705,Kira Depot,Masaka,Sprite 300Ml,10,23000,Cash,Daniel,230000
+2026-09-10,ORD-1706,Kampala Mini Mart,Wakiso,Mirinda 300Ml,15,22000,Mobile Money,Grace,330000
+2026-11-10,ORD-1707,Kampala Mini Mart,Kampala,Nile Special 500Ml,50,36000,Cash,Ivan,1800000
+2026-10-17,ORD-1708,Entebbe Kiosk,Kampala,Nile Special 500Ml,10,36000,Cash,Ivan,360000
+2026-10-17,ORD-1709,Seeta Stores,Mbarara,Novida 300Ml,15,21000,Mobile Money,Amina,315000
+2026-10-01,ORD-1710,Entebbe Kiosk,Lira,Sprite 300Ml,20,23000,Credit,Brian,460000
+2026-11-06,ORD-1711,Mbale Supermarket,Wakiso,Pepsi 300Ml,30,23000,Credit,Ivan,690000
+2026-10-12,ORD-1712,Lira Wholesalers,Mbarara,Bell Lager 500Ml,50,35000,Credit,Ivan,1750000
+2026-10-18,ORD-1713,Mbarara Depot,Entebbe,Stoney 300Ml,25,24000,Cash,Brian,600000
+2026-10-07,ORD-1714,Mbale Supermarket,Mukono,Coca-Cola 300Ml,25,24000,Mobile Money,Brian,600000
+2026-09-25,ORD-1715,Nakasero Kiosk,Lira,Fanta Orange 300Ml,30,23000,Cash,Amina,690000
+2026-11-03,ORD-1716,Kira Depot,Mbarara,Novida 300Ml,5,21000,Cash,Sarah,105000
+2026-11-28,ORD-1717,Bweyogerere Shop,Entebbe,Mirinda 300Ml,25,22000,Credit,Sarah,550000
+2026-09-17,ORD-1718,Nakasero Kiosk,Entebbe,Fanta Orange 300Ml,15,23000,Mobile Money,Brian,345000
+2026-09-26,ORD-1719,Kawempe Shop,Mukono,Pepsi 300Ml,15,23000,Cash,Amina,345000
